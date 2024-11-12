@@ -2,23 +2,23 @@ This guide covers the main tools used in the open source FPGA development flow f
 
 ## Tool Flow Overview
 
-1. [Yosys](https://github.com/yosyshq/yosys) - Synthesis
+1. [[Yosys ‐ synth_gowin]] - Synthesis
    - Converts your Verilog code into a netlist of basic logic elements
    - Optimizes and maps designs to FPGA primitives
    - Outputs JSON format for place & route
 
-2. [nextpnr-himbaechel](https://github.com/YosysHQ/nextpnr) - Place & Route
+2. [[Nextpnr‐Himbaechel Gowin]] - Place & Route
    - Places logic elements on the physical FPGA
    - Routes connections between elements
    - Ensures timing constraints are met
    - Takes JSON from Yosys and outputs placed design
 
-3. [gowin_pack](https://github.com/YosysHQ/apicula) - Bitstream Generation
+3. [[gowin_pack]] - Bitstream Generation
    - Converts placed & routed design into binary bitstream
    - Handles device-specific configurations
    - Creates final `.fs` file for programming
 
-4. [openFPGALoader](https://github.com/trabucayre/openFPGALoader) - Programming
+4. [[openFPGALoader]] - Programming
    - Programs the bitstream onto the physical FPGA
    - Supports multiple programming interfaces
    - Handles device detection and configuration
