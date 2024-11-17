@@ -1,5 +1,7 @@
-# ELVDS\_IOBUF\_R
+The Gowin ELVDS\_IOBUF\_R primitive is an emulated LVDS bidirectional buffer with dynamic ODT (On-Chip Driver) functionality. It supports data transmission over differential signals, as indicated by its port diagram which shows input/output (IOB), output (O), enable (OEN), and other control signals.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

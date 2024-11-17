@@ -1,5 +1,7 @@
-# DLE
+The DLE (Data Latch with Latch Enable) primitive is a latch that enables control. The input signal G is active-high, meaning it must be high for the latch to function. This primitive holds the data input D if the latch enable signal G is asserted.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

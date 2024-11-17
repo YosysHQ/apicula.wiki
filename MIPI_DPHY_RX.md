@@ -1,5 +1,7 @@
-# MIPI\_DPHY\_RX
 
+
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

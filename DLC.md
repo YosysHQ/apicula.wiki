@@ -1,5 +1,7 @@
-# DLC
+The Gowin DLC primitive is a latch with the function of clear, which means it can store data (D) when a control signal G and an asynchronous clear signal CLEAR are high. The stored data is available at the output Q.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

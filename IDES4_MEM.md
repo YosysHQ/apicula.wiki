@@ -1,5 +1,7 @@
-# IDES4\_MEM
+The 1 to 4 Deserializer with Memory (IDES4\_MEM) realizes 1:4 serial-parallel conversion, where each pulse data is shifted by one bit. After four shifts, the output data will be the same as the data before the shift. The ICLK connects the output signal DQSR90 of DQS and sends data to IDES4\_MEM according to the ICLK clock edge, while WADDR [2: 0] and RADDR [2: 0] connect to the output signals WPOINT and RPOINT of DQS, respectively.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

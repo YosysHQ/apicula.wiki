@@ -1,5 +1,15 @@
-# FLASH608K
+FLASH608K has following features:
+ 10,000 write cycles
+ Data retention for more than ten years (+85℃)
+ Data Width: 32
+ Size: 304 rows * 64 columns * 32 bits = 608 Kbits
+ Page erase size: 2,048 bytes
+ Quick page erasure/ read/write operations
+ Access time: 25ns (Max)
+ Program time: 16μs (Max)
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

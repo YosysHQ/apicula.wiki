@@ -1,5 +1,7 @@
-# IDES14
+The Gowin IDES14 primitive is a deserializer that converts 1 bit of serial input into 14 bits of parallel output. It supports calibration (CALIB) to adjust the sequence of output data, which can be shifted by one bit per pulse. The primary clock (PCLK) is typically derived from the high-speed clock (FCLK) frequency division.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

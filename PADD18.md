@@ -1,5 +1,7 @@
-# PADD18
+The Gowin PADD18 primitive is an 18-bit pre-adder that performs the function of pre-add, pre-subtract, or shifting. It has two inputs, A (or SIA) and B (or SBI), with corresponding registers to enhance timing function. The output is DOUT, and it contains a MUXA, MUXB, REGA, and REGB, among other components, as per the provided logic diagram.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

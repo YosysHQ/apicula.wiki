@@ -1,5 +1,7 @@
-# ROM16
+The ROM16 primitive is a read-only memory with 16 address depth and 1-bit data width. It reads the data specified by the address corresponding to the data stored in ROM, and its timing diagram is as shown in Figure 5-9. The memory is initialized using INIT, and it has a data bit width of 1, where the address determines the output data in ROM.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

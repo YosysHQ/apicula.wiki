@@ -1,5 +1,7 @@
-# DL
+The Data Latch (DL) primitive has a control signal G that is active-high. The D input stores data, which is then output as Q when G is high, otherwise retaining its initial value of 0.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

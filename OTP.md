@@ -1,5 +1,7 @@
-# OTP
+The OTP (One Time Programming) primitive, also known as 8.9 OTP, is a device that stores chip product information in a factory area, which can be read using this primitive. This means that once programmed with specific data, the OTP device cannot be modified or updated afterwards. The OTP primitive is supported for various Gowin devices, including the Arora family, and is typically used when the Configuration - Bitstream background programming is set to I2C/JTAG/SSPI/QSSPI or OFF with SPI Nor Flash Interface IP in use.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

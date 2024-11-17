@@ -1,5 +1,7 @@
-# DLP
+The DLP (Data Latch with Asynchronous Preset) primitive is a latch that can be preset asynchronously by an active-high control signal. It has four ports: D (data input), PRESET (asynchronous preset input, active-high), G (control signal, active-high), and Q (output data). The primitive can store the initial value of '1' unless the PRESET signal is asserted, at which point it stores the value on the D input.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

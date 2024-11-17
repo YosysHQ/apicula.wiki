@@ -1,5 +1,7 @@
-# AE350\_SOC
 
+
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

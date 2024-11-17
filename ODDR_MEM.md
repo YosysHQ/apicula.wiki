@@ -1,5 +1,7 @@
-# ODDR\_MEM
+The ODDR\_MEM (Dual Data Rate Output with Memory) primitive in the Gowin FPGA family supports double data rate output with memory, requiring a DQS signal. It is used for transferring double data rate signals from FPGA devices. The TCLK clock connects to the DQSW0 or DQSW270 of the DQS output signal and outputs data according to the TCLK clock edge. Two outputs are available: Q0, which is the double-rate data output, and Q1, which is used for the OEN signal of IOBUF/TBUF connected to Q0.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

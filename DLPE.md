@@ -1,5 +1,7 @@
-# DLPE
+The DLPE (Data Latch with Asynchronous Preset and Latch Enable) primitive is a latch that provides enable control and preset functions, with the control signal G being active-high. The input ports include D (data), PRESET (asynchronous preset, active-high), G (control signal, active-high), CE (clock enable), and the output port Q (data output).
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

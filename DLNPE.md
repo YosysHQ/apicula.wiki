@@ -1,5 +1,7 @@
-# DLNPE
+The DLNPE primitive is a latch with enable control and preset, where G is an active-low control signal. It has inputs for data (D), asynchronous preset (PRESET), clock enable (CE), and an inverted gate (G) that is not further described in the provided text. The output of the primitive is Q, which represents the data output.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

@@ -1,5 +1,7 @@
-# MULT9X9
+The MULT9X9 is a multiplier unit that supports 9-bit multiplication, allowing for the implementation of the equation: DOUT = A × B.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

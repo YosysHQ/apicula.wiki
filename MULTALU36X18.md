@@ -1,5 +1,10 @@
-# MULTALU36X18
+The MULTALU36X18 primitive is a 36x18 multiplier with ALU (Arithmetic Logic Unit) function, supporting three arithmetic modes: 
+- A signed multiplication mode where C=A*B
+- An unsigned addition mode where DOUT = A + B
+- A signed addition mode where DOUT = A + B when A and B are both positive or both negative.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

@@ -1,5 +1,10 @@
-# FLASH64K
+The FLASH64K has the following features: 
+ 10,000 write cycles 
+ Size: 32 rows * 64 columns * 32 bits = 64 Kbits 
+ Data retention for more than 10 years (+85℃)
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

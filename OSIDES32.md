@@ -1,5 +1,7 @@
-# OSIDES32
+The OSIDES32 primitive is a deserializer that takes 1 bit serial input and produces 32 bits parallel output, implementing an oversampling serial-to-parallel function. It can be achieved using two Input/Output Latches (IOLs) with asynchronous reset support, but does not have the capability to adjust the output data sequence using CALIB. The oversampling process involves four FCLK phases, P, QP, N, and QN, which are 0°, 90°, 180°, and 270° respectively, and are related to the primary clock (PCLK) by a frequency relationship of fPCLK = 1/4fFCLKP.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

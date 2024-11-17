@@ -1,5 +1,7 @@
-# BUFG
 
+
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

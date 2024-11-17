@@ -1,5 +1,7 @@
-# OSCA
+The Gowin OSCA primitive is a programmable on-chip crystal oscillator that provides a clock source for MSPI programming mode, supports dynamic on/off, and offers a clock resource for user designs. It can be configured to produce up to 64 different clock frequencies by setting the FREQ\_DIV parameter, with an output clock frequency calculated by fCLKOUT = fossc/FREQ\_DIV, where fossc is the OSC oscillation frequency.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

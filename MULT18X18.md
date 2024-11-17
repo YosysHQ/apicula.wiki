@@ -1,5 +1,7 @@
-# MULT18X18
+The MULT18X18 primitive supports 18-bit multiplication, based on the information provided.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

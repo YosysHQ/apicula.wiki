@@ -1,5 +1,7 @@
-# DCE
+The DCE primitive allows the internal logic to dynamically enable or disable the GCLK network, reducing total device power when the clock is disabled. When enabled, it slew's all logic driven by this clock.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

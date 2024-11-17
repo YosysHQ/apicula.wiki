@@ -1,5 +1,7 @@
-# OSER4\_MEM
+The OSER4\_MEM primitive realizes 4:1 parallel serial conversion with memory. The TCLK connects to the output signal DQSW0 or DQSW270 of DQS, and outputs data from the OSER4\_MEM according to the TCLK clock edge, with Q0 as the serial output and Q1 used for the OEN signal of IOBUF/TBUF connected to Q0. The frequency relation among PCLK, FCLK, and TCLK is 1:2:1, and the phase relationship between FCLK and TCLK can be determined according to the DLLSTEP and WSTEP values of DQS.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

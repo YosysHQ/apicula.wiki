@@ -1,5 +1,7 @@
-# MULT12X12
+The MULT12X12 primitive implements a 12-bit multiplication, which can perform multiplications such as A * B or (A ± D) * B. It is one of two multiplier modes available in each DSP macro unit, with the other being the 27x36 multiplier.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

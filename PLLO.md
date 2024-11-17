@@ -1,5 +1,7 @@
-# PLLO
+The Gowin PLLO primitive supports four clock outputs and adjusts frequency, phase, and duty cycle based on a given input clock. It can multiply or divide the input clock frequency by adjustable factors, allowing for different output clocks of various phases and frequencies. The input clock frequency must be set within the specified range described in the FPGA Product Datasheet to ensure correct operation.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

@@ -1,5 +1,7 @@
-# FLASH256K
+The FLASH256K primitive has a size of 256 Kbits, with non-volatile and power-off saving functions. It is composed of row memory cells and column memory cells, with one row consisting of 64 column memory cells. The column memory size is 32 bits, the row memory size is 2048 bits, and page erasure is supported in 2048 bytes per page. Other features include 10,000 write cycles, data retention for over ten years at +85℃, a data width of 32, access time of 25ns (Max), program time of 16μs (Max), page erasure time of 120ms (Max), and specific electric current requirements for read, write, and erase operations.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

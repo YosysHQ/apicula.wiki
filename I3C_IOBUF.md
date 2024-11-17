@@ -1,5 +1,7 @@
-# I3C\_IOBUF
+The I3C\_IOBUF primitive is a bidirectional buffer that includes Normal mode and I3C mode, used as a bi-directional buffer when MODESEL is high and as a normal buffer when MODESEL is low. It has three ports: I (Input), IO (Inout, bidirectional), and O (Output), with additional inputs including IB, IL, MDOESEL, and MODESEL. This primitive is supported by various LittleBee devices from Gowin, as listed in the Devices Supported table.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

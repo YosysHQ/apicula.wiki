@@ -1,5 +1,7 @@
-# DLNC
+The DLNC primitive is a latch with asynchronous clear capability. It takes in an input data signal D, a gate signal G that is active-low, and a clear signal CLEAR. The output QCLEAR is affected by the CLEAR signal when it is asserted asynchronously, regardless of the state of the D and G signals.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

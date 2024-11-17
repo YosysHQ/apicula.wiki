@@ -1,5 +1,7 @@
-# FLASH96KA
+The Gowin FLASH96KA primitive has a size of 96 Kbits, supports sleep mode, and has non-volatile and power-off save functions. It is composed of row memory cells and column memory cells, with one row consisting of 64 column memory cells, each 32 bits wide. The flash has a page erasure capability of 2048 bytes per page and supports quick page erasure, read, write operations. Additionally, it features a data retention time of more than ten years at +85°C, with a maximum access time of 25ns, program time of 16μs, and page erasure time of 120ms.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

@@ -1,5 +1,7 @@
-# SDPX9B
 
+
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

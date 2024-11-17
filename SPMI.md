@@ -1,5 +1,7 @@
-# SPMI
+The Gowin SPMI primitive is a System Power Management Interface (SPMI) that allows for dynamic control of on-chip system power supply through a two-wire serial interface, as shown in Figure 8-7. The SPMI port diagram indicates the various signals supported by this primitive, including ENEXT, DATAI, ADDRI, CA, SA, PA, LOCRESET, RESETN, CE, CLKEXT, CLK, and others, which can be used to control and manage system power supply.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

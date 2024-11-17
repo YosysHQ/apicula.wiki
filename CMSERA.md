@@ -1,5 +1,7 @@
-# CMSERA
+The CMSERA primitive continuously monitors configuration memory, detects soft errors, and attempts to correct them within its capabilities. This is accomplished by reading the configuration memory frame by frame, performing ECC decoding and CRC, correcting a limited number of error bits by reprogramming the corrected frame data back into SRAM, and using the SEREN signal to start or stop this process based on critical signal transitions.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

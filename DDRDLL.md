@@ -1,5 +1,7 @@
-# DDRDLL
+The Gowin DDRDLL primitive can generate different phase delay steps based on a given input clock for clock phase shift. It calculates an output STEP signal that drives DQS, DLLDLY modules, and also allows the STEP to be routed to user logic. The clock input sources of DDRDLL include GCLK and the adjacent HCLK.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

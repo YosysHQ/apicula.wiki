@@ -1,5 +1,7 @@
-# I3C
+The Gowin I3C primitive is a two-wire bus that supports devices with improved features over traditional port protocols, including low power consumption and high data rate capabilities. It combines key features of I2C and SPI protocols to effectively reduce physical ports on integrated circuits while retaining existing advantages. The primitive can support devices such as the LittleBee GW1NZ series (GW1NZ-1, GW1NZ-1C) with minimal additional details provided in the text.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

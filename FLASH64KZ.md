@@ -1,5 +1,7 @@
-# FLASH64KZ
+The Gowin FLASH64KZ primitive has a size of 64 Kbits, with a fixed width and depth. It offers non-volatile and power-off saving functions without an initial value. Key features include: 10,000 write cycles, data retention for over 10 years at +85℃, support for page erasure (2,048 bytes per page), quick page erasure/write operation, access time of 25ns (Max), program time of 16μs (Max), and page erasure time of 120ms (Max).
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |
