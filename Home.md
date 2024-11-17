@@ -2,6 +2,8 @@ This guide covers the main tools used in the open source FPGA development flow f
 
 ## Tool Flow Overview
 
+We have broad but not total coverage of [[supported primitives]].
+
 1. [[Yosys ‐ synth_gowin]] - Synthesis
    - Converts your Verilog code into a netlist of basic logic elements
    - Optimizes and maps designs to FPGA primitives
@@ -42,3 +44,7 @@ openFPGALoader -b tangnano9k final.fs
 ```
 
 Check the individual tool documentation for detailed options and advanced usage.
+
+## Transparency 
+
+Parts of this documentation were written with the help of AI, scripts, and scripts written by AI, but a human always had the final say.
