@@ -1,4 +1,4 @@
-The PLL (Phase-Locked Loop) primitive in Arora FPGA products provides seven clock outputs, each supporting independent adjustment of clock frequency, phase, and duty cycle based on a given reference input clock. This allows for precise control over the timing signals within the design.
+The PLL (Phase-Locked Loop) primitive supports independent adjustment of clock frequency, phase, and duty cycle based on a given reference input clock. It provides seven clock outputs, each of which can be configured separately to suit specific design requirements. The PLL structure diagram is as shown in Figure 5-1.
 
 
 This device is not yet supported in Apicula

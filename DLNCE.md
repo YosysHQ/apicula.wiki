@@ -1,4 +1,4 @@
-The DLNCE (Data Latch with Asynchronous Clear, Latch Enable, and Inverted Gate) primitive is a latch that can be controlled by an enable signal and cleared asynchronously. It has four ports: D (data input), Q (output data), CLEAR (asynchronous clear, active-high), G (control signal, active-low), and CE (clock enable). The primitive can store the value of the D input and output it on Q when enabled by CE, but will be cleared to its initial value (0) when the CLEAR signal is asserted.
+The DLNCE (Data Latch with Asynchronous Clear, Latch Enable, and Inverted Gate) primitive is a latch that enables control and clear functionality. It takes in input data D, an asynchronous clear signal CLEAR (active-high), a control signal G (active-low), a clock enable signal CE, and outputs the stored data Q. The initial value of the DLNCE is 0 by default.
 
 
 This device is not yet supported in Apicula

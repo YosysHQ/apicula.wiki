@@ -1,4 +1,4 @@
-The IDDR\_MEM (Input Double Data Rate with Memory) primitive realizes double data rate input with memory, providing output data to FPGA logic at the same clock edge. It requires use with DQS and needs to be connected according to specific rules: ICLK connects the DQSR90 of DQS output signals and sends data to IDDR\_MEM, while WADDR [2: 0] connects to the WPOINT output signal and RADDR [2: 0] connects to the RPOINT output signal of DQS. The frequency relation between PCLK and ICLK is defined as PCLK = ICLK * ff, where ff can be determined based on the DLLSTEP value of DQS.
+The IDDR\_MEM primitive realizes double data rate input with memory. It output data is provided to FPGA logic at the same clock edge, requiring use with DQS. ICLK connects the DQSR90 of DQS output signals and sends data to IDDR\_MEM according to the ICLK clock edge. The frequency relation between PCLK and ICLK is PCLK = ICLK/ff, where ff is determined by the DLLSTEP value of DQS.
 
 
 This device is not yet supported in Apicula

@@ -1,5 +1,7 @@
-# IDES10
+The IDES10 is a 1-to-10 deserializer that takes a single bit serial input (D) and provides a 10-bit parallel output. It realizes a 1:10 serial-parallel conversion, where the data is shifted by one bit per pulse of PCLK, with the CALIB signal allowing adjustment to the sequence of output data. The output signals are Q0 to Q9, with Q9 being equal to Q0 after 10 shifts.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

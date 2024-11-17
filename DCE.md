@@ -1,4 +1,4 @@
-The DCE primitive allows the internal logic to dynamically enable or disable the GCLK network, reducing total device power when the clock is disabled. When enabled, it slew's all logic driven by this clock.
+The DCE (Dynamic Clock Enable) primitive, also known as Global Clock 3.1 DCE, enables or disables the internal logic clocked by the GCLK network dynamically. When disabled, it reduces power consumption by stopping the slew of all logic driven by this clock. It has three ports: CLKIN for input clock signal, CE for clock enable signal (active-high), and CLKOUT for output clock signal.
 
 
 This device is not yet supported in Apicula

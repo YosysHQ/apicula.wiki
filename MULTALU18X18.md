@@ -1,4 +1,4 @@
-The MULTALU18X18 primitive is a 36x18 multiplier with ALU function, supporting three arithmetic modes: sum (A*B+C), subtract (A*B-C), and magnitude (|A*B|).
+The MULTALU18X18 primitive is a 36x18 multiplier with ALU function that supports three arithmetic modes: addition, subtraction, and multiply. The operation performed by the primitive can be selected from these three options based on the values of the C\_ADD\_SUB input.
 
 
 This device is supported in Apicula.

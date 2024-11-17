@@ -1,4 +1,4 @@
-The Gowin MIPI\_OBUF primitive is a configurable output buffer that can function as either a (HS) High-Speed MIPI output buffer when MODESEL is high or as a (LP) Low-Power MIPI output buffer when MODESEL is low, without further specifying its functionality.
+The MIPI\_OBUF primitive is used as an (HS) MIPI output buffer when the MODESEL input is high, and as a (LP) MIPI output buffer when the MODESEL input is low. It does not provide any additional information about its functionality beyond this mode-dependent behavior.
 
 
 This device is not yet supported in Apicula

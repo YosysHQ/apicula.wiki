@@ -1,5 +1,7 @@
-# OSER16
+The OSER16 is a 16 to 1 serializer that converts 16 bits of parallel input into 1 bit of serial output. It typically uses an FCLK frequency divided by 18 to generate a PCLK, which drives the serialization process.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

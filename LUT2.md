@@ -1,5 +1,7 @@
-# LUT2
+The LUT2 primitive is a 2-input look-up table that allows you to look up corresponding data according to the input address after initializing, then it outputs the data.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

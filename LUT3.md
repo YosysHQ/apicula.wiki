@@ -1,5 +1,7 @@
-# LUT3
+LUT3 is a 3-input look-up table. After initializing, you can look up the corresponding data according to the input address, then it outputs the data.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

@@ -1,4 +1,4 @@
-The TLVDS\_IBUF\_ADC primitive is a true LVDS input buffer used in conjunction with the ADC module to implement the ADC dynamic voltage source selection. It takes three inputs: I (input differential signal A), IB (input differential signal B), and ADCEN (ADC dynamic enable signal). The output of this primitive is not specified, so it can be inferred that it only acts as an input buffer, possibly for the ADC module to process the TLVDS signals.
+The Gowin TLVDS\_IBUF\_ADC primitive is a true LVDS (Low Voltage Differential Signaling) input buffer used in conjunction with an ADC (Analog-to-Digital Converter) module. It is designed to implement ADC dynamic voltage source selection, with inputs for differential signals A and B, as well as a dynamic enable signal. The primitive takes these inputs and provides a output that can be used by the ADC module.
 
 
 This device is not yet supported in Apicula

@@ -1,4 +1,4 @@
-The DLLDLY primitive generates a delayed clock output based on CLKIN, with a delay step size of approximately 12.5ps. It supports static, dynamic, and adaptive modes for delay adjustment, although adaptive mode is not supported in GW5A-25 devices. The primitive adjusts the input clock according to the CSTEP or DLLSTEP signal to produce the delayed output.
+The DLLDLY primitive is a clock delay module that adjusts the input clock according to the CSTEP or DLLSTEP signal, generating the corresponding phase delay to get the delayed output based on CLKIN. The delay step size of CSTEP/DLLSTEP is about 12.5ps, and delay adjustment supports static, dynamic, and adaptive modes.
 
 
 This device is not yet supported in Apicula

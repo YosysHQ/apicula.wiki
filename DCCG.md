@@ -1,4 +1,4 @@
-The HCLK duty cycle correction module (DCCG) is a primitive that takes in an input clock signal (CLKIN) and outputs a corrected clock signal (CLKOUT). It has four modes of operation, including buffered mode, +80ps mode, -80ps mode, and another +80ps mode. The DCCG can be instantiated using the following Verilog code: `PORT MAP(CLKIN=>clkin, CLKOUT=>clkout);`.
+The HCLK duty cycle correction module (DCCG) is a primitive that provides clock frequency correction, specifically supporting duty cycle correction. The DCCG has two ports: CLKIN for inputting the clock signal and CLKOUT for outputting the corrected clock signal. It also has a parameter called DCC\_MODE with four possible values (2'b00, 2'b01, 2'b10, and 2'b11), which control different correction modes. The primitive supports various Gowin device series, including GW1N and GW1NR.
 
 
 This device is not yet supported in Apicula

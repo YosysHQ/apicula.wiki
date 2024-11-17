@@ -1,5 +1,7 @@
-# DFFS
+The DFFS primitive is a D Flip-Flop with synchronous set, which is pos-edge triggered. It has three ports: D for input data, CLK for clock input, and SET for synchronous set, active-high.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

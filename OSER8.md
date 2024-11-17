@@ -1,5 +1,7 @@
-# OSER8
+The 8-to-1 Serializer (OSER8) is a primitive that serializes 8 bits of parallel input into 1 bit of serial output. It has one output, Q0, which is the serial output, and one output, Q1, used as the OEN signal for an IOBUF/TBUF connected to Q0. The inputs are D0-D7, and it has clock inputs PCLK and FCLK, with RESET also available.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

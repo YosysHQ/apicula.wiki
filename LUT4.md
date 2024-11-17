@@ -1,5 +1,7 @@
-# LUT4
+The Gowin LUT4 primitive is a 4-input look-up table that stores 16-bit data. After initialization, it allows for data lookup based on a 4-bit input address, outputting the corresponding 16-bit data value. The LUT4 has four inputs (I0-I3) and one output (F), with an optional parameter (INIT) to set the initial contents of the table from 0 to 65535 (hexadecimal values 0000 to ffff).
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

@@ -1,4 +1,4 @@
-The 1-to-32 Deserializer (IDES32) primitive realizes a 1:32 serial-to-parallel conversion, where a single bit of serial input is converted into 32 bits of parallel output. The output data is provided to FPGA logic at the same clock edge, and CALIB allows for adjusting the sequence of output data. The data is shifted one bit per pulse, with the final output being the same as the initial input after thirty-two shifts.
+The Gowin IDES32 primitive is a 1-to-32 deserializer that converts 1 bit of serial input into 32 bits of parallel output. The output data is updated at the same clock edge as the input, and the CALIB signal allows for adjustment of the sequence of output data. The data is shifted one bit per pulse, resulting in a 32-bit output after 32 shifts, with the final output being the same as the original 1-bit input.
 
 
 This device is not yet supported in Apicula

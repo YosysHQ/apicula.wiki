@@ -1,5 +1,7 @@
-# RAM16S1
+The RAM16S1 primitive is a single-port SSRAM with an address depth of 16 and a data width of 1. It has synchronous write operation, where data is loaded into the corresponding memory address at the rising edge of the clock (CLK) when the Write Enable (WRE) signal is high. The read and write addresses are the same, and during read operation, the data stored in RAM is retrieved based on the specified address.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

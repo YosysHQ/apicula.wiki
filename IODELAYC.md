@@ -1,4 +1,4 @@
-The IOWIN IODELAYC module provides a total of 128 (0 to 127) delays, adding more delay adjustments compared to IODELAY. It can only be used for I/O logic input, not for I/O logic output.
+The IODELAYC module provides a total of 128 (0 to 127) delays, adding more delay adjustments compared to IODELAY. It can be used for I/O logic input, but not for I/O logic output.
 
 
 This device is not yet supported in Apicula

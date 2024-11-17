@@ -1,5 +1,7 @@
-# DFFNC
+The DFFNC primitive is a neg-edge triggered D Flip-Flop with asynchronous clear. It has four ports: D (input data), CLK (clock input), CLEAR (asynchronous clear, active-high), and Q (output data). The default initial value of the DFFNC is 1'b0.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

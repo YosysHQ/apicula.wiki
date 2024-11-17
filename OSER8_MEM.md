@@ -1,4 +1,4 @@
-The OSER8\_MEM primitive realizes 8:1 parallel serial conversion, outputting data from the primitive according to the TCLK clock edge, with Q0 being the serial output and Q1 serving as the OEN signal for IOBUF/TBUF connected to Q0.
+The OSER8\_MEM primitive realizes 8:1 parallel serial conversion, outputting data according to the TCLK clock edge. The Q0 signal is the serial output, and Q1 is used for the OEN signal of IOBUF/TBUF connected to Q0.
 
 
 This device is not yet supported in Apicula

@@ -1,5 +1,7 @@
-# MUX2\_LUT7
 
+
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

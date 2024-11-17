@@ -1,5 +1,7 @@
-# DCS
+The Gowin DCS (Dynamic Clock Selector) primitive is used to dynamically switch between four clock inputs, GCLK0-GCLK3, via a CRU (Clock Router Unit). It has two clock switching modes: "Non-glitchless" and "Glitchless". In Non-glitchless mode, the output clock can glitch depending on the time of switching. In Glitchless mode, it is possible to avoid glitches by configuring the CLKSEL signal to switch the clock signal using DCS\_MODE.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

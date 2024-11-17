@@ -1,5 +1,7 @@
-# RAM16S2
+The RAM16S2 is a single-port SSRAM (Static Shift Register Array Memory) with 16 address depth and 2-bit data width. It has synchronous write and asynchronous read operations, implemented using LUTs in the CFU. The write operation is performed when WRE (Write Enable) is high, at the rising edge of CLK, while the read operation reads the data specified by the address corresponding to the data stored in RAM.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

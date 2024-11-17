@@ -1,4 +1,4 @@
-The 1 to 4 Deserializer with Memory (IDES4\_MEM) realizes 1:4 serial-parallel conversion, where each pulse data is shifted by one bit. After four shifts, the output data will be the same as the data before the shift. The ICLK connects the output signal DQSR90 of DQS and sends data to IDES4\_MEM according to the ICLK clock edge, while WADDR [2: 0] and RADDR [2: 0] connect to the output signals WPOINT and RPOINT of DQS, respectively.
+The IDES4\_MEM primitive realizes 1:4 serial-parallel conversion with memory. It takes in data from a serializer at the rising edge of ICLK, and outputs four parallel bits (Q0, Q1, Q2, and Q3) to the FPGA logic at the same clock edge. The output data is provided after shifting each pulse data by one bit, resulting in the original data being restored after four shifts. The primitive also supports CALIB to adjust the sequence of output data and determines phase relationships between PCLK, FCLK, and ICLK based on a DLLSTEP value from DQS.
 
 
 This device is not yet supported in Apicula
@@ -20,9 +20,22 @@ This device is not yet supported in Apicula
 | WADDR | 3 | input |
 
 
+## Parameters
+
+| Parameter | Default Value |
+|-----------|---------------|
+| GSREN |   |
+| ID |   |
+| LSREN |   |
+
+
 ## Verilog Instantiation
 ```verilog
-IDES4_MEM ides4_mem_inst (
+IDES4_MEM #(
+    .GSREN(GSREN),
+    .ID(ID),
+    .LSREN(LSREN)
+) ides4_mem_inst (
     .CALIB(CALIB),
     .D(D),
     .FCLK(FCLK),

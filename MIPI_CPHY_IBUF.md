@@ -1,4 +1,4 @@
-The MIPI\_CPHY\_IBUF primitive supports two modes: Low Power (LP) mode and High Speed (HS) mode. In LP mode, it has bidirectional functionality when certain control signals are low or high, allowing input and output on different pin combinations. In HS mode, the primitive receives differential inputs from six IO pins and provides outputs on three OH pins, with HSEN controlling the mode enable.
+The MIPI\_CPHY\_IBUF primitive supports both LP (Low Power) mode and HS (High Speed) mode. In LP mode, it allows for bidirectional functionality when OEN is low, and switching between input and output based on the states of OEN, OENB, OL0/OL1/OL2, and OB0/OB1/OB2. In HS mode, IO0, IOB0, IO1, IOB1, IO2, and IOB2 are differential inputs with outputs OH0, OH1, and OH2 controlled by HSEN.
 
 
 This device is not yet supported in Apicula

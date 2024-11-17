@@ -1,4 +1,4 @@
-The HCLK duty cycle correction module (DCC) is a primitive that corrects the duty cycle of the input clock signal. The DCC has two ports: CLKIN, which receives the input clock signal, and CLKOUT, which outputs the corrected clock signal. The functionality of the Gowin DCC primitive is to take an input clock signal, possibly with an incorrect duty cycle, and output a clock signal with a standard 50% duty cycle.
+The HCLK duty cycle correction module (DCC) is a primitive that corrects the duty cycle of an input clock signal, as indicated by its name. Its ports include DCCCLKIN for the input clock and CLKOUT for the output corrected clock. The specific details about the supported devices, such as the LittleBee GW1N and GW1NR series, are provided in another section of the document, suggesting that the primary function of the DCC primitive is to correct the duty cycle of a clock signal.
 
 
 This device is not yet supported in Apicula

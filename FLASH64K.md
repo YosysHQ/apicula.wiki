@@ -1,7 +1,4 @@
-The FLASH64K has the following features: 
- 10,000 write cycles 
- Size: 32 rows * 64 columns * 32 bits = 64 Kbits 
- Data retention for more than 10 years (+85℃)
+The FLASH64K primitive has a size of 64 Kbits, with a fixed width and depth. It features non-volatile and power-off saving functions, but does not have an initial value. The primitive can enter sleep mode when SLEEP is high, and it supports 10,000 write cycles, data retention for more than 10 years at +85℃, and has 32 rows, 64 columns, and a 32-bit depth.
 
 
 This device is not yet supported in Apicula

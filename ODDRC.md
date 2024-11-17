@@ -1,5 +1,7 @@
-# ODDRC
+The ODDRC primitive transfers double data rate signals from FPGA devices, where Q0 is a double rate data output and Q1 is used for the OEN signal of IOBUF/TBUF connected to Q1. The logic diagram shows DFFC and DFFNC components, MUX2 logic, and other elements that generate Q0 and Q1 outputs based on inputs D0, D1, TX, CLK, and CLEAR signals.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

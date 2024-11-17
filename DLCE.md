@@ -1,4 +1,4 @@
-The Gowin DLCE (Data Latch with Asynchronous Clear and Latch Enable) primitive is a data latch that has the function of enable control and asynchronous clear, with the control signal G being active-high. This means that the latch can be enabled or disabled by the G signal, and when cleared, the output Q will be reset to its initial value.
+The DLCE (Data Latch with Asynchronous Clear and Latch Enable) primitive is a latch that has the function of enable control and asynchronous clear. The control signal G is active-high, indicating that it must be high to activate the latch. This means that data can only be latched when the G signal is high, and the CLEAR signal is used for an asynchronous reset, where clearing the latch overrides any other operation.
 
 
 This device is not yet supported in Apicula

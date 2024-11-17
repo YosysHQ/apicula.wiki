@@ -1,4 +1,4 @@
-The Gowin DQS (Data Strobe) primitive is a bi-directional data strobe circuit for DDR memory interface, primarily used to adjust the phase relationship between DQSIN and DQSR90, DQSW0, and DQSW270. This adjustment enables write leveling and read calibration in memory control IP. The primitive takes inputs from DLLSTEP (delay step control), FCLK (fast clock), HOLD, PCLK (primary clock), and RDIR (read delay direction), and produces the DQS output.
+The Gowin DQS primitive is a bi-directional data strobe circuit for DDR memory interface, used to adjust the phase relationship between DQSIN and DQSR90, DQSW0 and DQSW270 to complete write leveling and read calibration. It has an input port called RDIR that adjusts the delay direction of DDR read, with "0" increasing the delay and "1" decreasing it. The primitive is used as a key component of memory control IP and supports various device families, including Arora, GW2A, GW2AN, GW2AR, and GW2ANR.
 
 
 This device is not yet supported in Apicula
@@ -36,10 +36,12 @@ This device is not yet supported in Apicula
 
 | Parameter | Default Value |
 |-----------|---------------|
-| DQS\_MODE | X1 |
-| FIFO\_MODE\_SEL | 0 (0b0) |
-| HWL | false |
-| RD\_PNTR | 0 (0b000) |
+| DQS\_MODE |   |
+| FIFO\_MODE\_SEL |   |
+| GSREN |   |
+| HWL |   |
+| ID |   |
+| RD\_PNTR |   |
 
 
 ## Verilog Instantiation
@@ -47,7 +49,9 @@ This device is not yet supported in Apicula
 DQS #(
     .DQS_MODE(DQS_MODE),
     .FIFO_MODE_SEL(FIFO_MODE_SEL),
+    .GSREN(GSREN),
     .HWL(HWL),
+    .ID(ID),
     .RD_PNTR(RD_PNTR)
 ) dqs_inst (
     .DLLSTEP(DLLSTEP),

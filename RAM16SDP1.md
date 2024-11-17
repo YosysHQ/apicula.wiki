@@ -1,5 +1,7 @@
-# RAM16SDP1
+The RAM16SDP1 primitive is a semi-dual-port SSRAM with 16 address depth and 1-bit data width. It has two asynchronous addresses, write address WAD and read address RAD. The write operation is performed when WRE is high, at the rising edge of CLK, loading data into the corresponding write address in memory. The read operation determines the output data by the read address, with no timing diagram provided to illustrate this functionality.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

@@ -1,4 +1,4 @@
-The PADD9 is a 9-bit pre-adder that performs the function of pre-add, pre-subtract or shifting.
+The PADD9 is a 9-bit pre-adder that performs the functions of pre-add, pre-subtract or shifting.
 
 
 This device is supported in Apicula.

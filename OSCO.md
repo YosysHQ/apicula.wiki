@@ -1,5 +1,7 @@
-# OSCO
+The GOWIN OSCO primitive supports dynamic shutdowning of the oscillator and regulator power supply, utilizing an on-chip crystal.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

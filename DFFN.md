@@ -1,5 +1,7 @@
-# DFFN
+The DFFN primitive is a generic D Flip-Flop with neg-edge clock, where data (D) is captured on the falling edge of the clock (CLK). The output (Q) will be the same as the input (D) at the next clock cycle. The initial value of the flip-flop is pre-set to '0' by default.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

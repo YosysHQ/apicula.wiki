@@ -1,4 +1,4 @@
-The MIPI\_CPHY\_OBUF primitive includes HS (high-speed) mode and LP (low-power) mode, acting as a MIPI CPHY high-speed output buffer when MODESEL is high and a low-power bi-directional buffer when MODESEL is low. It consists of three pairs of IOs and supports input signals I0, I1, and I2 in HS mode, with O0, O1, and O2 being the corresponding output signals.
+The MIPI\_CPHY\_OBUF primitive includes HS (high-speed) and LP (low-power) modes. In HS mode, when MODESEL is high, it acts as a MIPI CPHY output buffer with three pairs of I/Os: (I0, O0), (I1, O1), and (I2, O2). When MODESEL is low, it acts as an LP MIPI CPHY bi-directional buffer.
 
 
 This device is not yet supported in Apicula

@@ -1,5 +1,7 @@
-# ODDR
+The ODDR (ODDR) primitive, also known as Dual Data Rate Output, is used for transferring double data rate signals from FPGA devices. The Q0 output is the double rate data output, while Q1 is used for the OEN signal of an IOBUF/TBUF connected by Q1.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

@@ -1,4 +1,4 @@
-The IDES8\_MEM primitive realizes 1:8 serial parallel conversion, provides output data to FPGA logic at the same clock edge, and supports CALIB to adjust the sequence of output data. The data is shifted by one bit per pulse, and after eight shifts, the output data will be the same as the input data before the shift.
+The 1:8 Deserializer with Memory (IDES8\_MEM) primitive realizes 1:8 serial parallel conversion, providing output data to FPGA logic at the same clock edge. It also supports CALIB (calibration) to adjust the sequence of output data, shifting the data by one bit per pulse and returning to the original state after eight shifts.
 
 
 This device is not yet supported in Apicula

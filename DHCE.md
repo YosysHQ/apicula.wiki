@@ -1,4 +1,4 @@
-The Gowin DHCE primitive allows for dynamically turning on/off the HCLK signal, enabling or disabling the clock output. The primitive can be instantiated directly, as shown in the provided code examples. Its ports include CLKIN (clock input), CEN (clock enable input, active-low), and CLKOUT (clock output).
+The Gowin DHCE primitive can be used to dynamically turn on/off the HCLK signal, and it has three ports: CLKIN (clock input), CEN (clock enable, active-low), and CLKOUT (clock output). The primitive can be instantiated directly in a design using either Verilog or VHDL.
 
 
 This device is not yet supported in Apicula

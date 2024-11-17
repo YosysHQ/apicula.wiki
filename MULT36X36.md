@@ -1,4 +1,4 @@
-The MULT36X36 primitive supports 36-bit multiplication, as indicated by its name. It takes two 36-bit inputs A and B, along with some control signals such as clock (CLK), enable (CE), and reset (RESET). The output is a 72-bit result, denoted as MOUT[71:0]. There are also input signals ASIGN and BSIGN, which likely indicate the sign of each input number. The primitive's logic diagram shows several registers (REGA, REGB, REGP, and REGOUT0) and some internal logic to perform the multiplication operation.
+The MULT36X36 primitive supports 36-bit multiplication, as indicated by its name. It takes two 36-bit inputs A and B, and produces a 72-bit output MOUT[71:0]. The inputs are denoted as REGA (or IREGA) for A and REGB (or IREGB) for B, while the output is DOUT. The primitive also includes control signals such as CLK, CE, RESET, ASIGN, and BSIGN.
 
 
 This device is supported in Apicula.

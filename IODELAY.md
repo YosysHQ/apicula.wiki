@@ -1,4 +1,4 @@
-The IODELAY primitive is a programmable delay unit in the IO module, providing a total of 256 (0~255) delays with a single-step delay time of about 12.5ps in some devices, or 128 (0~127) delays with a single-step delay time of about 30ps and 18ps in other devices. The IODELAY can be used for input or output of I/O logic, but not both at the same time, and has three setting modes: static mode, dynamic mode, and adaptive mode.
+The Gowin IODELAY primitive is a programmable delay unit that can be used for input or output logic in FPGA designs. It provides a total of 128 (0~127) delays, with single-step delay times of approximately 30ps for the GW1N series and 18ps for the GW2A series. The IODELAY module has multiple setting modes, including static mode, dynamic mode, and adaptive mode, allowing users to adjust the delay value as needed.
 
 
 This device is not yet supported in Apicula

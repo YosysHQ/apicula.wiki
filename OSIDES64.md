@@ -1,4 +1,4 @@
-The OSIDES64 performs 1-bit serial input to 64-bit parallel output oversampling serial-to-parallel conversion using two I/O logic (IOL) modules, with asynchronous reset functionality and a CALIB function for data ordering adjustment not supported. It achieves this by taking four samples in the same fclk cycle, as opposed to normal serial-to-parallel mode which performs only two samples on the rising and falling edges of fclk in one cycle.
+The OSIDES64 primitive performs 1-bit serial input to 64-bit parallel output oversampling serial-to-parallel conversion using two I/O logs (IOLs), achieving 1:64 oversampling with asynchronous reset functionality. It does not support the CALIB function for adjusting the order of output data, and it takes four samples in the same fclk cycle, unlike normal serial-to-parallel mode which performs only two samples on the rising and falling edges of fclk in one fclk cycle.
 
 
 This device is not yet supported in Apicula

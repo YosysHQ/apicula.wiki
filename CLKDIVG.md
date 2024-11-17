@@ -1,4 +1,4 @@
-The CLKDIVG primitive is a clock divider module that generates a divider clock with the same phase as the input clock, similar in function to the CLKDIV. It has a fixed position and its input is from a fixed IO.
+The CLKDIVG is a clock divider module that generates a divider clock with the same phase as the input clock; there is only one CLKDIVG with a fixed position. Its input is from fixed IO and its functions are the same as those of CLKDIV.
 
 
 This device is not yet supported in Apicula

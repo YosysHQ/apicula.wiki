@@ -1,5 +1,7 @@
-# OVIDEO
+The OVIDEO primitive is a serializer that realizes 7:1 parallel to serial conversion, converting 7 bits of parallel input data into 1 bit of serial output data. The primary clock input (PCLK) is usually obtained by frequency division of the high-speed clock input (FCLK), with a typical ratio of 3.5 PCLK per FCLK.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

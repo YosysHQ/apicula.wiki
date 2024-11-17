@@ -1,5 +1,7 @@
-# EMCU
+The Gowin EMCU primitive supports various functions, including two UARTs, two Timers, a Watchdog, 16-bit GPIO, two additional UARTs, JTAGs, six User Interrupt interfaces, AHB Flash read interface, AHB Sram read/write interface, two AHB bus extension interfaces, and one APB bus extension interface.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

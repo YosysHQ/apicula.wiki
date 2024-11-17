@@ -1,4 +1,4 @@
-The Gowin MIPI\_OBUF\_A primitive is a MIPI output buffer that includes both High-Speed (HS) mode and Low-Power (LP) mode. When MODESEL is high, it operates in HS mode; when MODESEL is low, it operates in LP mode. In LP mode, the IL port is used as an A input, whereas in HS mode, only I is used. This primitive supports devices such as GW1N and GW1NR series from LittleBee.
+The MIPI\_OBUF\_A primitive is used as a (HS) MIPI output buffer when MODESEL is high, and as a (LP) MIPI output buffer with IL signal input in LP mode when MODESEL is low. It supports devices from the LittleBee GW1N and GW1NR series, apart from those listed in Table 3-12, as per Table 3-14, and does not support certain specific devices such as GW5A-138B, GW5AS-138B, GW5AST-138B, GW5AT-138B, and GW5AT-75B.
 
 
 This device is not yet supported in Apicula

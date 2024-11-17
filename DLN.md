@@ -1,4 +1,4 @@
-The DLN (Data Latch with Inverted Gate) primitive is a latch with the control signal active-low, meaning that its input G must be driven low to enable data to be latched. The port diagram shows that D represents the data input, Q represents the output of the latch, and G represents the inverted gate input.
+The Gowin DLN primitive is a latch with the control signal active-low, meaning its input (G) is used in an inverted manner. This implies that the gate is normally high and becomes low to enable the latch, which stores data at inputs D. The output (Q) of this latch reflects the stored data.
 
 
 This device is not yet supported in Apicula

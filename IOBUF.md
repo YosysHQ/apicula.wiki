@@ -1,5 +1,7 @@
-# IOBUF
+The Gowin IOBUF primitive is a bi-directional buffer that functions as an input buffer when the OEN (Output Enable) signal is high, allowing data to be read from the IO pin, and as an output buffer when OEN is low, enabling data to be written to the IO pin.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

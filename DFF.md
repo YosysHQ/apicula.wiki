@@ -1,5 +1,7 @@
-# DFF
+The D Flip-Flop (DFF) primitive, pos-edge triggered, is commonly used for signal sampling and processing. The port diagram shows inputs D, CLK, and output QDFF. Port descriptions indicate that D is an input data input, CLK is an input clock input, and Q is an output data output.
 
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

@@ -1,4 +1,4 @@
-The Gowin CMSER (Configuration Memory Soft Error Recovery) primitive continuously monitors configuration memory, detects soft errors, and attempts to correct them within its capabilities. This is accomplished by reading the configuration memory frame by frame, performing ECC decoding and CRC, correcting a limited number of error bits, and programming the corrected frame data back into SRAM.
+The CMSER (Configuration Memory Soft Error Recovery) primitive continuously monitors configuration memory, detects soft errors, attempts to correct them within its capabilities, reads the configuration memory frame by frame in the user design backend, performs ECC decoding and CRC, and programs corrected frame data back into SRAM.
 
 
 This device is not yet supported in Apicula

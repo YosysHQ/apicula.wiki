@@ -1,4 +1,4 @@
-The IODELAYB primitive provides a total of 128 (0 to 127) delay in each IO module, adding more delay adjustments compared to the IODELAY primitive. It can be used for I/O logic input, but not for I/O logic output.
+The IODELAYB module provides a total of 128 (0 to 127) delay, adding more delay adjustments compared to IODELAY. It can be used for I/O logic input, but not for I/O logic output.
 
 
 This device is not yet supported in Apicula

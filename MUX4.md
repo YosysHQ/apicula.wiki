@@ -1,4 +1,4 @@
-The Gowin MUX4 primitive is a 4-to-1 multiplexer that selects one of four inputs as the output based on the selection signal. It has two selection inputs (S0 and S1) and four data input signals (I0, I1, I2, and I3). The port diagram and description are provided in Figure 3-7 and Table 3-18, respectively.
+The Gowin MUX4 primitive is a 4-to-1 multiplexer that selects one of the four inputs as the output based on two selection signals, S0 and S1. It has five ports: I0, I1, I2, and I3 are input data inputs, while O is the output. The primitive is instantiated in VHDL using a COMPONENT statement, where the MUX4 component is connected to the uut port map with the corresponding input/output signals.
 
 
 This device is not yet supported in Apicula

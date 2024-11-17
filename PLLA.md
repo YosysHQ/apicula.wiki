@@ -1,4 +1,4 @@
-The Arora Ⅴ FPGA products' PLLA (Phase-Locked Loop Analog) provides seven clock outputs, each supporting independent adjustment of clock frequency, phase, and duty cycle based on a given reference input clock. This allows for flexible timing control in digital system design.
+The Gowin PLLA primitive supports independent adjustment of clock frequency, phase, and duty cycle based on a given reference input clock. It provides seven clock outputs.
 
 
 This device is not yet supported in Apicula

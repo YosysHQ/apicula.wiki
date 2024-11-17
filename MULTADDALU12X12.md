@@ -1,4 +1,4 @@
-The MULTADDALU12x12 primitive implements a 48-bit ALU operation, followed by two 12 x 12 multiplier outputs. It has four operation modes: DOIT = A0 * B0 ± A1 * B1; DOIT = DOIT ± (A0 * B0 ± A1 * B1); DOIT = CASI ± A0 * B0 ± A1 * B1; and DOIT = CASI ± (A0 * B0 ± A1 * B1) + DOIT. The primitive allows for accumulation of the multiplication results, resulting in a 48-bit output after each operation.
+The MULTADDALU12x12 primitive implements a 48-bit ALU operation, followed by two 12 x 12 multiplier outputs. It has four operation modes, including: (1) DOUBT = A0 * B0 ± A1 * B1, (2) DOUBT = DOUBT ± (A0 * B0 ± A1 * B1), (3) DOUBT = CASI ± A0 * B0 ± A1 * B1, and (4) DOUBT = CASI ± (A0 * B0 ± A1 * B1) + DOUBT.
 
 
 This device is not yet supported in Apicula

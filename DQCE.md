@@ -1,4 +1,4 @@
-The DQCE (Dynamic Quotient Clock Enable) primitive allows for dynamic control over the internal clock network in a Gowin FPGA device. Specifically, it enables or disables the PCLK network in a quadrant, and can also disable the dynamic clock control to always enable the PCLK network when disabled. This feature reduces power consumption by preventing logic driven by the affected clocks from toggling when the clocks are disabled.
+The DQCE (Dynamic Quadrant Clock Enable) primitive in Gowin FPGA devices dynamically controls the internal logic's enablement, allowing GCLK0~GCLK5 to be turned on or off. When a GCLK is disabled, the internal logic driven by it will not toggle, reducing power consumption. Normal operation of the DQCE requires at least one falling edge change in the CLKIN signal, and it can be controlled via the CE (Clock Enable) input signal, which is active-high.
 
 
 This device is supported in Apicula.

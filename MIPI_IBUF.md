@@ -1,4 +1,4 @@
-The Gowin MIPI\_IBUF primitive supports two modes: LP (Low Power) mode and HS (High Speed) mode. In LP mode, it operates bidirectionally, with input/output signals connected to a pad. When OEN is low, I is input and IO is output; when OEN is high, IO is input and OL is output; when OENB is low, IB is input and IOB is output; when OENB is high, IOB is input and OB is output. In HS mode, IO and IOB are the differential inputs, with OH as the output, controlled by the termination resistor through HSREN, and enabled by HSEH.
+The MIPI\_IBUF primitive supports two modes: LP (Low-Power) mode and HS (High-Speed) mode. In LP mode, it provides bi-directional functionality with different behavior based on the state of the OEN and OENB inputs. When OEN is low, I is input and IO is output; when OEN is high, IO is input and OL is output; when OENB is low, IB is input and IOB is output; when OENB is high, IOB is input and OB is output. In HS mode, IO and IOB are the differential inputs, with OH as the output, and HSREN controlling the termination resistor.
 
 
 This device is not yet supported in Apicula

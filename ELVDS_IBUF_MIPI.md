@@ -1,4 +1,4 @@
-The ELVDS\_IBUF\_MIPI primitive supports both Low-Power (LP) and High-Speed (HS) modes, with Port I and Port IB connected to a pad. In LP mode, Port IB is an input and Port OL is an output, while in HS mode, Port I and Port IB are differential inputs and Port OH is an output.
+The ELVDS\_IBUF\_MIPI primitive supports both LP (Low Power) mode and HS (High Speed) mode. In LP mode, port IB is an input and port OL is an output. In HS mode, ports I and IB are differential inputs and port OH is the output data signal. Port A supports HS mode, while port B implements LP mode only, with port IB being an input and port OL being an output in this mode.
 
 
 This device is not yet supported in Apicula

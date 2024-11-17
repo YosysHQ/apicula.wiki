@@ -1,5 +1,7 @@
-# RAM16S4
+The RAM16S4 primitive is a single-port SSRAM with 16 address depth and 4-bit data width. It allows for both synchronous write and asynchronous read operations, with the same address used for both read and write operations. When WRE (Write Enable) is high, the data is loaded into the corresponding address in the memory at the rising edge of CLK (Clock). In a read operation, the data stored in RAM is read out based on the address specified.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |

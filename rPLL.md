@@ -1,5 +1,9 @@
-# rPLL
+Here is a summary of the functionality of the Gowin rPLL primitive based on the provided text:
 
+The Gowin rPLL (rational Phase-Locked Loop) primitive adjusts clock phase, duty cycle, frequency (multiplication and division), to generate output clocks with different phases and frequencies. It can multiply or divide the input clock frequency by a factor determined by FBDIV and IDIV, respectively, resulting in an output clock frequency of fCLKOUT = (fCLKIN * FBDIV) / IDIV. Additionally, it can adjust the output clock duty cycle based on the ODIV value, with the output clock frequency being fVCO = fCLKOUT * ODIV.
+
+
+This device is supported in Apicula.
 ## Ports
 
 | Port | Size | Direction |

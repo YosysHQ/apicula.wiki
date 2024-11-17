@@ -1,4 +1,4 @@
-The MULT27X36 primitive implements a 27-bit x 36-bit multiplication. It takes two inputs, A and B, each having 26 and 35 bits respectively, and produces a 62-bit output result (DOUT[62:0]).
+The MULT27X36 primitive implements 27-bit x 36-bit multiplication. It takes two inputs, A[26:0] and B[35:0], and produces a 62-bit output DOUT[62:0]. The input values are stored in registers, and the operation is controlled by clock (CLK), enable (CE), and reset (RESET) signals.
 
 
 This device is not yet supported in Apicula

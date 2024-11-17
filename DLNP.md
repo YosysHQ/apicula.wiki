@@ -1,4 +1,4 @@
-The Gowin DLNP primitive functions as a latch with the ability to perform asynchronous preset, and it features an active-low control signal G.
+The DLNP primitive has the function of asynchronous preset, and control signal G is active-low.
 
 
 This device is not yet supported in Apicula

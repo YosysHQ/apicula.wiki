@@ -1,4 +1,4 @@
-The Gowin SAMB primitive, also known as the SPI Address for Multi Boot (SAMB), is used for address selection in Multi Boot mode. It allows for selection of both static and dynamic addresses. The primitive is supported by various devices from the Arora family, including GW2AN, GW5AT, GW5A, and GW5AST. The SAMB port has a LOADN\_SPIAD pin for selecting between static and dynamic SPI addresses on the GW2AN device, or a LOAD pin for the same purpose on the Arora V device.
+The SAMB (SAMB Address for Multi Boot) primitive is used for address selection in multi-boot mode, allowing for either static or dynamic SPI addresses to be selected. This is achieved through a signal that determines whether a static SPI address or a dynamically generated SPI address should be used, with the specific timing and logic varying depending on the device series (e.g., GW2AN or Arora V) being targeted.
 
 
 This device is not yet supported in Apicula

@@ -1,4 +1,4 @@
-The Gowin CLKDIV primitive generates a divider clock that has the same phase as the input clock, used in IO logic mode. It supports frequency division by 2/3.5/4/5/8 for certain devices (GW1N-1S, GW1NS-4, etc.) and by 2/3.5/4/5 for other devices (various Gowin models). The CALIB input signal can be used to adjust the output clock's phase in conjunction with the IOLOGIC primitive, with different adjustments made every falling edge depending on the division factor.
+The Gowin CLKDIV primitive is a clock frequency divider that generates a divider clock with the same phase as the input clock. It supports various division modes, including 2/3.5/4/5 frequency division for some devices, and 2/3.5/4/5 frequency division for other devices. The CALIB signal can be used to adjust the output clock phase in conjunction with IOLOGIC, resulting in different phase adjustments per falling edge and cycle based on the specific division mode (e.g., 180 degrees every 2 falling edges for a 2x divider).
 
 
 This device is supported in Apicula.

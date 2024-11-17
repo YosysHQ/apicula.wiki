@@ -1,4 +1,4 @@
-The DLNE (Data Latch with Latch Enable and Inverted Gate) primitive is a latch that enables control through its function, with a control signal G that is active-low. It takes in data D, control signal G, clock enable CE, and outputs Q. The initial value of DLNE is 1'b0, as specified by the INIT parameter.
+The DLNE primitive is a latch with enable control, where the control signal G is active-low. It takes in data D, clock enable CE, and outputs Q, with an initial value of 1'b0. The G input can be used to control the latch's behavior, but its specific functionality beyond being active-low is not specified.
 
 
 This device is not yet supported in Apicula

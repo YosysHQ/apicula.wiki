@@ -1,12 +1,4 @@
-FLASH608K has following features:
- 10,000 write cycles
- Data retention for more than ten years (+85℃)
- Data Width: 32
- Size: 304 rows * 64 columns * 32 bits = 608 Kbits
- Page erase size: 2,048 bytes
- Quick page erasure/ read/write operations
- Access time: 25ns (Max)
- Program time: 16μs (Max)
+The FLASH608K primitive has a size of 608 Kbits, is composed of row memory and column memory cells with one row being 64 column memory cells, supports page erasure of 2048 bytes per page, and has features including 10,000 write cycles, data retention for more than ten years at +85℃, a data width of 32 bits, and access and program times of 25ns (max) and 16μs (max), respectively.
 
 
 This device is supported in Apicula.

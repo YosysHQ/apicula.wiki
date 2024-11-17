@@ -1,5 +1,7 @@
-# DFFNCE
+The DFFNCE primitive is a D Flip-Flop with clock enable and asynchronous clear. It has three ports: Q (output), D (input data), CLK (clock input), CLEAR (asynchronous clear), and CE (clock enable). The flip-flop is neg-edge triggered, meaning it captures the input value on the falling edge of the clock signal when the clock enable (CE) is high.
 
+
+This device is not yet supported in Apicula
 ## Ports
 
 | Port | Size | Direction |
