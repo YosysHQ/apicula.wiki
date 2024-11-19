@@ -1,4 +1,3 @@
-# LUT Related Components
 
 ## LUT1
 

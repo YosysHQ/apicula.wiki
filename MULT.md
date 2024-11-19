@@ -1,4 +1,3 @@
-# MULT Related Components
 
 ## MULT12X12
 

@@ -1,4 +1,3 @@
-# PLL Related Components
 
 ## PLL
 

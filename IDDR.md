@@ -1,4 +1,3 @@
-# IDDR Related Components
 
 ## IDDR
 

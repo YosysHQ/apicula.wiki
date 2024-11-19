@@ -1,4 +1,3 @@
-# IODELAY Related Components
 
 ## IODELAY
 

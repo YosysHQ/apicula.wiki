@@ -1,4 +1,3 @@
-# TLVDS Related Components
 
 ## TLVDS\_IBUF
 

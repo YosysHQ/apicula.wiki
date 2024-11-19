@@ -1,4 +1,3 @@
-# DHCE Related Components
 
 ## DHCE
 

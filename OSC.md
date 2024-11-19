@@ -1,4 +1,3 @@
-# OSC Related Components
 
 ## OSC
 

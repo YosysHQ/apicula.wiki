@@ -1,4 +1,3 @@
-# GTR12 Related Components
 
 ## GTR12\_PMAC
 

@@ -1,4 +1,3 @@
-# MUX Related Components
 
 ## MUX16
 

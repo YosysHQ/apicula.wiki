@@ -1,4 +1,3 @@
-# ADC Related Components
 
 ## ADC
 

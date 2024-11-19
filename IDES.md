@@ -1,4 +1,3 @@
-# IDES Related Components
 
 ## IDES10
 

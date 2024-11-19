@@ -1,4 +1,3 @@
-# RAM16S Related Components
 
 ## RAM16S1
 

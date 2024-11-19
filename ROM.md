@@ -1,4 +1,3 @@
-# ROM Related Components
 
 ## ROM
 

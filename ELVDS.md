@@ -1,4 +1,3 @@
-# ELVDS Related Components
 
 ## ELVDS\_IBUF
 

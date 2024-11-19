@@ -1,4 +1,3 @@
-# OSER Related Components
 
 ## OSER10
 

@@ -1,4 +1,3 @@
-# MIPI Related Components
 
 ## MIPI\_CPHY
 
