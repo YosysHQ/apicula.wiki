@@ -1,7 +1,7 @@
 The DFFNP primitive is a digital flip-flop with asynchronous preset, which means that it can be preset (i.e., cleared) by an active-low asynchronous input. The functionality of this primitive is summarized as follows: the Q output will follow the D input when the CLK input is high, and the Q output will be set to 0 (reset) when the RESET input is low, regardless of the state of the other inputs.
 
 
-This device is not yet supported in Apicula
+This device is supported in Apicula
 ## Ports
 
 | Port | Size | Direction |
