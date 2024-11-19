@@ -1,7 +1,7 @@
 The DFFNPE primitive, also known as a D Flip-Flop with clock enable and asynchronous preset, is neg-edge triggered. It has four ports: D (data input), CLK (clock input), PRESET (asynchronous preset input), CE (clock enable input), and Q (output data). The primitive can be configured to have an initial value of either 1'b0 or 1'b1.
 
 
-This device is not yet supported in Apicula
+This device is supported in Apicula
 ## Ports
 
 | Port | Size | Direction |
