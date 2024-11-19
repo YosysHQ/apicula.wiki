@@ -1,13 +1,13 @@
 FLASH96K has the following features. 
- 100,000 write cycles 
- Data retention for more than 10 years (+85℃) 
- 8/16/32 bits data-in and data-out 
- Size: 48 rows * 64 columns * 32 bits = 96 Kbits 
- Page size: 256 bytes 
- 3 μA standby current
+* 100,000 write cycles 
+* Data retention for more than 10 years (+85℃) 
+* 8/16/32 bits data-in and data-out 
+* Size: 48 rows * 64 columns * 32 bits = 96 Kbits 
+* Page size: 256 bytes 
+* 3 μA standby current
 
 
-This device is not yet supported in Apicula
+This device is supported in Apicula
 ## Ports
 
 | Port | Size | Direction |
