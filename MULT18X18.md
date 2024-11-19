@@ -1,7 +1,7 @@
 The Gowin MULT18X18 primitive supports 18-bit multiplication, taking two 18-bit inputs A and B, and producing a 36-bit output. It has multiple control ports for data selection, enable, clocking, and reset, indicating its potential to be used in more complex digital signal processing applications.
 
 
-This device is not yet supported in Apicula
+This device is supported in Apicula
 ## Ports
 
 | Port | Size | Direction |
