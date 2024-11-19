@@ -1,7 +1,7 @@
 
 
 
-This device is not yet supported in Apicula
+This device is supported in Apicula
 ## Ports
 
 | Port | Size | Direction |
