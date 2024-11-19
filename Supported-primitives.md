@@ -13,219 +13,219 @@ Inaccuracies in the generated data have been corrected by hand.
 
 | Primitive | GW1N | GW2A | GW5A | Apicula |
 | --- | --- | --- | --- | --- |
-| [[MUX2]] | ✓ | ✓ | ✓ |  |
-| [[MUX2\_LUT5]] | ✓ | ✓ | ✓ | ✓ |
-| [[MUX2\_LUT6]] | ✓ | ✓ | ✓ | ✓ |
-| [[MUX2\_LUT7]] | ✓ | ✓ | ✓ | ✓ |
-| [[MUX2\_LUT8]] | ✓ | ✓ | ✓ | ✓ |
-| [[MUX2\_MUX8]] | ✓ | ✓ | ✓ |  |
-| [[MUX2\_MUX16]] | ✓ | ✓ | ✓ |  |
-| [[MUX2\_MUX32]] | ✓ | ✓ | ✓ |  |
-| [[MUX4]] | ✓ | ✓ | ✓ |  |
-| [[MUX8]] | ✓ | ✓ | ✓ |  |
-| [[MUX16]] | ✓ | ✓ | ✓ |  |
-| [[MUX32]] | ✓ | ✓ | ✓ |  |
-| [[LUT1]] | ✓ | ✓ | ✓ | ✓ |
-| [[LUT2]] | ✓ | ✓ | ✓ | ✓ |
-| [[LUT3]] | ✓ | ✓ | ✓ | ✓ |
-| [[LUT4]] | ✓ | ✓ | ✓ | ✓ |
-| [[LUT5]] | ✓ | ✓ | ✓ |  |
-| [[LUT6]] | ✓ | ✓ | ✓ |  |
-| [[LUT7]] | ✓ | ✓ | ✓ |  |
-| [[LUT8]] | ✓ | ✓ | ✓ |  |
+| [MUX2](MUX#MUX2) | ✓ | ✓ | ✓ |  |
+| [MUX2_LUT5](MUX#MUX2_LUT5) | ✓ | ✓ | ✓ | ✓ |
+| [MUX2_LUT6](MUX#MUX2_LUT6) | ✓ | ✓ | ✓ | ✓ |
+| [MUX2_LUT7](MUX#MUX2_LUT7) | ✓ | ✓ | ✓ | ✓ |
+| [MUX2_LUT8](MUX#MUX2_LUT8) | ✓ | ✓ | ✓ | ✓ |
+| [MUX2_MUX8](MUX#MUX2_MUX8) | ✓ | ✓ | ✓ |  |
+| [MUX2_MUX16](MUX#MUX2_MUX16) | ✓ | ✓ | ✓ |  |
+| [MUX2_MUX32](MUX#MUX2_MUX32) | ✓ | ✓ | ✓ |  |
+| [MUX4](MUX#MUX4) | ✓ | ✓ | ✓ |  |
+| [MUX8](MUX#MUX8) | ✓ | ✓ | ✓ |  |
+| [MUX16](MUX#MUX16) | ✓ | ✓ | ✓ |  |
+| [MUX32](MUX#MUX32) | ✓ | ✓ | ✓ |  |
+| [LUT1](LUT#LUT1) | ✓ | ✓ | ✓ | ✓ |
+| [LUT2](LUT#LUT2) | ✓ | ✓ | ✓ | ✓ |
+| [LUT3](LUT#LUT3) | ✓ | ✓ | ✓ | ✓ |
+| [LUT4](LUT#LUT4) | ✓ | ✓ | ✓ | ✓ |
+| [LUT5](LUT#LUT5) | ✓ | ✓ | ✓ |  |
+| [LUT6](LUT#LUT6) | ✓ | ✓ | ✓ |  |
+| [LUT7](LUT#LUT7) | ✓ | ✓ | ✓ |  |
+| [LUT8](LUT#LUT8) | ✓ | ✓ | ✓ |  |
 | [[ALU]] | ✓ | ✓ | ✓ | ✓ |
-| [[DFF]] | ✓ | ✓ |  | ✓ |
-| [[DFFE]] | ✓ | ✓ |  | ✓ |
-| [[DFFS]] | ✓ | ✓ |  | ✓ |
-| [[DFFSE]] | ✓ | ✓ | ✓ | ✓ |
-| [[DFFR]] | ✓ | ✓ |  | ✓ |
-| [[DFFRE]] | ✓ | ✓ | ✓ | ✓ |
-| [[DFFP]] | ✓ | ✓ |  | ✓ |
-| [[DFFPE]] | ✓ | ✓ | ✓ | ✓ |
-| [[DFFC]] | ✓ | ✓ |  | ✓ |
-| [[DFFCE]] | ✓ | ✓ | ✓ | ✓ |
-| [[DFFN]] | ✓ | ✓ |  | ✓ |
-| [[DFFNE]] | ✓ | ✓ |  | ✓ |
-| [[DFFNS]] | ✓ | ✓ |  | ✓ |
-| [[DFFNSE]] | ✓ | ✓ |  | ✓ |
-| [[DFFNR]] | ✓ | ✓ |  | ✓ |
-| [[DFFNRE]] | ✓ | ✓ |  | ✓ |
-| [[DFFNP]] | ✓ | ✓ |  | ✓ |
-| [[DFFNPE]] | ✓ | ✓ |  | ✓ |
-| [[DFFNC]] | ✓ | ✓ |  | ✓ |
-| [[DFFNCE]] | ✓ | ✓ |  | ✓ |
-| [[DL]] | ✓ | ✓ |  |  |
-| [[DLE]] | ✓ | ✓ |  |  |
-| [[DLC]] | ✓ | ✓ |  |  |
-| [[DLCE]] | ✓ | ✓ | ✓ |  |
-| [[DLP]] | ✓ | ✓ |  |  |
-| [[DLPE]] | ✓ | ✓ | ✓ |  |
-| [[DLN]] | ✓ | ✓ |  |  |
-| [[DLNE]] | ✓ | ✓ |  |  |
-| [[DLNC]] | ✓ | ✓ |  |  |
-| [[DLNCE]] | ✓ | ✓ |  |  |
-| [[DLNP]] | ✓ | ✓ |  |  |
-| [[DLNPE]] | ✓ | ✓ |  |  |
+| [DFF](DFF#DFF) | ✓ | ✓ |  | ✓ |
+| [DFFE](DFF#DFFE) | ✓ | ✓ |  | ✓ |
+| [DFFS](DFF#DFFS) | ✓ | ✓ |  | ✓ |
+| [DFFSE](DFF#DFFSE) | ✓ | ✓ | ✓ | ✓ |
+| [DFFR](DFF#DFFR) | ✓ | ✓ |  | ✓ |
+| [DFFRE](DFF#DFFRE) | ✓ | ✓ | ✓ | ✓ |
+| [DFFP](DFF#DFFP) | ✓ | ✓ |  | ✓ |
+| [DFFPE](DFF#DFFPE) | ✓ | ✓ | ✓ | ✓ |
+| [DFFC](DFF#DFFC) | ✓ | ✓ |  | ✓ |
+| [DFFCE](DFF#DFFCE) | ✓ | ✓ | ✓ | ✓ |
+| [DFFN](DFF#DFFN) | ✓ | ✓ |  | ✓ |
+| [DFFNE](DFF#DFFNE) | ✓ | ✓ |  | ✓ |
+| [DFFNS](DFF#DFFNS) | ✓ | ✓ |  | ✓ |
+| [DFFNSE](DFF#DFFNSE) | ✓ | ✓ |  | ✓ |
+| [DFFNR](DFF#DFFNR) | ✓ | ✓ |  | ✓ |
+| [DFFNRE](DFF#DFFNRE) | ✓ | ✓ |  | ✓ |
+| [DFFNP](DFF#DFFNP) | ✓ | ✓ |  | ✓ |
+| [DFFNPE](DFF#DFFNPE) | ✓ | ✓ |  | ✓ |
+| [DFFNC](DFF#DFFNC) | ✓ | ✓ |  | ✓ |
+| [DFFNCE](DFF#DFFNCE) | ✓ | ✓ |  | ✓ |
+| [DL](DL#DL) | ✓ | ✓ |  |  |
+| [DLE](DL#DLE) | ✓ | ✓ |  |  |
+| [DLC](DL#DLC) | ✓ | ✓ |  |  |
+| [DLCE](DL#DLCE) | ✓ | ✓ | ✓ |  |
+| [DLP](DL#DLP) | ✓ | ✓ |  |  |
+| [DLPE](DL#DLPE) | ✓ | ✓ | ✓ |  |
+| [DLN](DL#DLN) | ✓ | ✓ |  |  |
+| [DLNE](DL#DLNE) | ✓ | ✓ |  |  |
+| [DLNC](DL#DLNC) | ✓ | ✓ |  |  |
+| [DLNCE](DL#DLNCE) | ✓ | ✓ |  |  |
+| [DLNP](DL#DLNP) | ✓ | ✓ |  |  |
+| [DLNPE](DL#DLNPE) | ✓ | ✓ |  |  |
 | [[INV]] | ✓ | ✓ | ✓ | ✓ |
 | [[IBUF]] | ✓ | ✓ | ✓ | ✓ |
 | [[OBUF]] | ✓ | ✓ | ✓ | ✓ |
 | [[TBUF]] | ✓ | ✓ | ✓ | ✓ |
 | [[IOBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[IDDR]] | ✓ | ✓ | ✓ | ✓ |
-| [[IDDRC]] | ✓ | ✓ | ✓ | ✓ |
-| [[ODDR]] | ✓ | ✓ | ✓ | ✓ |
-| [[ODDRC]] | ✓ | ✓ | ✓ | ✓ |
-| [[IDES4]] | ✓ | ✓ | ✓ | ✓ |
+| [IDDR](IDDR#IDDR) | ✓ | ✓ | ✓ | ✓ |
+| [IDDRC](IDDR#IDDRC) | ✓ | ✓ | ✓ | ✓ |
+| [ODDR](ODDR#ODDR) | ✓ | ✓ | ✓ | ✓ |
+| [ODDRC](ODDR#ODDRC) | ✓ | ✓ | ✓ | ✓ |
+| [IDES4](IDES#IDES4) | ✓ | ✓ | ✓ | ✓ |
 | [[IVIDEO]] | ✓ | ✓ | ✓ | ✓ |
-| [[IDES8]] | ✓ | ✓ | ✓ | ✓ |
-| [[IDES10]] | ✓ | ✓ | ✓ | ✓ |
-| [[IDES16]] | ✓ |  | ✓ | ✓ |
-| [[OSER4]] | ✓ | ✓ | ✓ | ✓ |
+| [IDES8](IDES#IDES8) | ✓ | ✓ | ✓ | ✓ |
+| [IDES10](IDES#IDES10) | ✓ | ✓ | ✓ | ✓ |
+| [IDES16](IDES#IDES16) | ✓ |  | ✓ | ✓ |
+| [OSER4](OSER#OSER4) | ✓ | ✓ | ✓ | ✓ |
 | [[OVIDEO]] | ✓ | ✓ | ✓ | ✓ |
-| [[OSER8]] | ✓ | ✓ | ✓ | ✓ |
-| [[OSER10]] | ✓ | ✓ | ✓ | ✓ |
-| [[OSER16]] | ✓ |  | ✓ | ✓ |
-| [[IODELAY]] | ✓ | ✓ | ✓ |  |
+| [OSER8](OSER#OSER8) | ✓ | ✓ | ✓ | ✓ |
+| [OSER10](OSER#OSER10) | ✓ | ✓ | ✓ | ✓ |
+| [OSER16](OSER#OSER16) | ✓ |  | ✓ | ✓ |
+| [IODELAY](IODELAY#IODELAY) | ✓ | ✓ | ✓ |  |
 | [[IEM]] | ✓ | ✓ |  |  |
-| [[RAM16S1]] | ✓ | ✓ | ✓ |  |
-| [[RAM16S2]] | ✓ | ✓ | ✓ |  |
-| [[RAM16S4]] | ✓ | ✓ | ✓ |  |
-| [[RAM16SDP1]] | ✓ | ✓ | ✓ | ✓ |
-| [[RAM16SDP2]] | ✓ | ✓ | ✓ | ✓ |
-| [[RAM16SDP4]] | ✓ | ✓ | ✓ | ✓ |
-| [[ROM16]] | ✓ | ✓ | ✓ |  |
+| [RAM16S1](RAM16S#RAM16S1) | ✓ | ✓ | ✓ |  |
+| [RAM16S2](RAM16S#RAM16S2) | ✓ | ✓ | ✓ |  |
+| [RAM16S4](RAM16S#RAM16S4) | ✓ | ✓ | ✓ |  |
+| [RAM16SDP1](RAM16S#RAM16SDP1) | ✓ | ✓ | ✓ | ✓ |
+| [RAM16SDP2](RAM16S#RAM16SDP2) | ✓ | ✓ | ✓ | ✓ |
+| [RAM16SDP4](RAM16S#RAM16SDP4) | ✓ | ✓ | ✓ | ✓ |
+| [ROM16](ROM#ROM16) | ✓ | ✓ | ✓ |  |
 | [[SP]] | ✓ | ✓ | ✓ | ✓ |
 | [[SPX9]] | ✓ | ✓ | ✓ | ✓ |
-| [[SDP]] | ✓ | ✓ |  |  |
-| [[SDPX9]] | ✓ | ✓ |  |  |
+| [SDP](SDP#SDP) | ✓ | ✓ |  |  |
+| [SDPX9](SDP#SDPX9) | ✓ | ✓ |  |  |
 | [[DP]] | ✓ | ✓ |  |  |
 | [[DPX9]] | ✓ | ✓ |  |  |
-| [[ROM]] | ✓ | ✓ |  |  |
-| [[ROMX9]] | ✓ | ✓ |  |  |
-| [[rSDP]] | ✓ | ✓ |  |  |
-| [[rSDPX9]] | ✓ | ✓ |  |  |
-| [[rROM]] | ✓ | ✓ |  |  |
-| [[rROMX9]] | ✓ | ✓ |  |  |
-| [[pROM]] | ✓ | ✓ | ✓ | ✓ |
-| [[pROMX9]] | ✓ | ✓ | ✓ | ✓ |
-| [[SDPB]] | ✓ | ✓ | ✓ | ✓ |
-| [[SDPX9B]] | ✓ | ✓ | ✓ | ✓ |
+| [ROM](ROM#ROM) | ✓ | ✓ |  |  |
+| [ROMX9](ROM#ROMX9) | ✓ | ✓ |  |  |
+| [rSDP](SDP#rSDP) | ✓ | ✓ |  |  |
+| [rSDPX9](SDP#rSDPX9) | ✓ | ✓ |  |  |
+| [rROM](ROM#rROM) | ✓ | ✓ |  |  |
+| [rROMX9](ROM#rROMX9) | ✓ | ✓ |  |  |
+| [pROM](ROM#pROM) | ✓ | ✓ | ✓ | ✓ |
+| [pROMX9](ROM#pROMX9) | ✓ | ✓ | ✓ | ✓ |
+| [SDPB](SDP#SDPB) | ✓ | ✓ | ✓ | ✓ |
+| [SDPX9B](SDP#SDPX9B) | ✓ | ✓ | ✓ | ✓ |
 | [[DPB]] | ✓ | ✓ | ✓ | ✓ |
 | [[DPX9B]] | ✓ | ✓ | ✓ | ✓ |
 | [[PADD18]] | ✓ | ✓ |  | ✓ |
 | [[PADD9]] | ✓ | ✓ |  | ✓ |
-| [[MULT9X9]] | ✓ | ✓ |  | ✓ |
-| [[MULT18X18]] | ✓ | ✓ |  | ✓ |
-| [[MULT36X36]] | ✓ | ✓ |  | ✓ |
-| [[MULTALU36X18]] | ✓ | ✓ |  | ✓ |
-| [[MULTADDALU18X18]] | ✓ | ✓ |  | ✓ |
-| [[MULTALU18X18]] | ✓ | ✓ |  | ✓ |
+| [MULT9X9](MULT#MULT9X9) | ✓ | ✓ |  | ✓ |
+| [MULT18X18](MULT#MULT18X18) | ✓ | ✓ |  | ✓ |
+| [MULT36X36](MULT#MULT36X36) | ✓ | ✓ |  | ✓ |
+| [MULTALU36X18](MULT#MULTALU36X18) | ✓ | ✓ |  | ✓ |
+| [MULTADDALU18X18](MULT#MULTADDALU18X18) | ✓ | ✓ |  | ✓ |
+| [MULTALU18X18](MULT#MULTALU18X18) | ✓ | ✓ |  | ✓ |
 | [[ALU54D]] | ✓ | ✓ |  | ✓ |
 | [[BUFG]] | ✓ | ✓ |  |  |
 | [[BUFS]] | ✓ | ✓ |  |  |
 | [[GND]] | ✓ | ✓ | ✓ | ✓ |
 | [[VCC]] | ✓ | ✓ | ✓ | ✓ |
 | [[GSR]] | ✓ | ✓ | ✓ | ✓ |
-| [[OSC]] | ✓ | ✓ | ✓ | ✓ |
-| [[OSCH]] | ✓ |  |  | ✓ |
-| [[OSCZ]] | ✓ |  |  | ✓ |
-| [[PLL]] | ✓ | ✓ | ✓ |  |
-| [[TLVDS\_IBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[TLVDS\_OBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[TLVDS\_TBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[TLVDS\_IOBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[ELVDS\_IBUF]] | ✓ | ✓ |  | ✓ |
-| [[ELVDS\_OBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[ELVDS\_TBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[ELVDS\_IOBUF]] | ✓ | ✓ | ✓ | ✓ |
-| [[MIPI\_IBUF]] | ✓ | ✓ | ✓ |  |
-| [[MIPI\_IBUF\_HS]] | ✓ |  |  |  |
-| [[MIPI\_IBUF\_LP]] | ✓ |  |  |  |
-| [[MIPI\_OBUF]] | ✓ |  |  |  |
-| [[MIPI\_OBUF\_A]] | ✓ |  | ✓ |  |
-| [[ELVDS\_IBUF\_MIPI]] | ✓ | ✓ |  |  |
+| [OSC](OSC#OSC) | ✓ | ✓ | ✓ | ✓ |
+| [OSCH](OSC#OSCH) | ✓ |  |  | ✓ |
+| [OSCZ](OSC#OSCZ) | ✓ |  |  | ✓ |
+| [PLL](PLL#PLL) | ✓ | ✓ | ✓ |  |
+| [TLVDS_IBUF](TLVDS#TLVDS_IBUF) | ✓ | ✓ | ✓ | ✓ |
+| [TLVDS_OBUF](TLVDS#TLVDS_OBUF) | ✓ | ✓ | ✓ | ✓ |
+| [TLVDS_TBUF](TLVDS#TLVDS_TBUF) | ✓ | ✓ | ✓ | ✓ |
+| [TLVDS_IOBUF](TLVDS#TLVDS_IOBUF) | ✓ | ✓ | ✓ | ✓ |
+| [ELVDS_IBUF](ELVDS#ELVDS_IBUF) | ✓ | ✓ |  | ✓ |
+| [ELVDS_OBUF](ELVDS#ELVDS_OBUF) | ✓ | ✓ | ✓ | ✓ |
+| [ELVDS_TBUF](ELVDS#ELVDS_TBUF) | ✓ | ✓ | ✓ | ✓ |
+| [ELVDS_IOBUF](ELVDS#ELVDS_IOBUF) | ✓ | ✓ | ✓ | ✓ |
+| [MIPI_IBUF](MIPI#MIPI_IBUF) | ✓ | ✓ | ✓ |  |
+| [MIPI_IBUF_HS](MIPI#MIPI_IBUF_HS) | ✓ |  |  |  |
+| [MIPI_IBUF_LP](MIPI#MIPI_IBUF_LP) | ✓ |  |  |  |
+| [MIPI_OBUF](MIPI#MIPI_OBUF) | ✓ |  |  |  |
+| [MIPI_OBUF_A](MIPI#MIPI_OBUF_A) | ✓ |  | ✓ |  |
+| [ELVDS_IBUF_MIPI](ELVDS#ELVDS_IBUF_MIPI) | ✓ | ✓ |  |  |
 | [[I3C\_IOBUF]] | ✓ | ✓ | ✓ |  |
-| [[TLVDS\_OEN\_BK]] | ✓ |  |  |  |
-| [[CLKDIV]] | ✓ | ✓ | ✓ | ✓ |
-| [[DHCEN]] | ✓ | ✓ |  | ✓ |
-| [[DLL]] | ✓ | ✓ |  |  |
-| [[DLLDLY]] | ✓ | ✓ | ✓ |  |
-| [[FLASH96K]] | ✓ |  |  | ✓ |
-| [[FLASH256K]] | ✓ |  |  | ✓ |
-| [[FLASH608K]] | ✓ |  |  | ✓ |
+| [TLVDS_OEN_BK](TLVDS#TLVDS_OEN_BK) | ✓ |  |  |  |
+| [CLKDIV](CLKDIV#CLKDIV) | ✓ | ✓ | ✓ | ✓ |
+| [DHCEN](DHCE#DHCEN) | ✓ | ✓ |  | ✓ |
+| [DLL](DL#DLL) | ✓ | ✓ |  |  |
+| [DLLDLY](DL#DLLDLY) | ✓ | ✓ | ✓ |  |
+| [FLASH96K](FLASH#FLASH96K) | ✓ |  |  | ✓ |
+| [FLASH256K](FLASH#FLASH256K) | ✓ |  |  | ✓ |
+| [FLASH608K](FLASH#FLASH608K) | ✓ |  |  | ✓ |
 | [[DCS]] | ✓ | ✓ | ✓ | ✓ |
 | [[DQCE]] | ✓ | ✓ |  | ✓ |
 | [[BANDGAP]] | ✓ |  |  | ✓ |
-| [[CLKDIV2]] | ✓ | ✓ | ✓ | ✓ |
+| [CLKDIV2](CLKDIV#CLKDIV2) | ✓ | ✓ | ✓ | ✓ |
 | [[DCC]] | ✓ |  |  |  |
-| [[DHCENC]] | ✓ |  |  |  |
+| [DHCENC](DHCE#DHCENC) | ✓ |  |  |  |
 | [[EMCU]] | ✓ |  |  | ✓ |
-| [[FLASH64K]] | ✓ |  |  | ✓ |
-| [[FLASH64KZ]] | ✓ |  |  | ✓ |
+| [FLASH64K](FLASH#FLASH64K) | ✓ |  |  | ✓ |
+| [FLASH64KZ](FLASH#FLASH64KZ) | ✓ |  |  | ✓ |
 | [[I3C]] | ✓ |  |  |  |
-| [[IODELAYA]] | ✓ | ✓ |  |  |
-| [[IODELAYC]] | ✓ |  |  |  |
-| [[PLLVR]] | ✓ |  |  | ✓ |
-| [[rPLL]] | ✓ | ✓ |  | ✓ |
+| [IODELAYA](IODELAY#IODELAYA) | ✓ | ✓ |  |  |
+| [IODELAYC](IODELAY#IODELAYC) | ✓ |  |  |  |
+| [PLLVR](PLL#PLLVR) | ✓ |  |  | ✓ |
+| [rPLL](PLL#rPLL) | ✓ | ✓ |  | ✓ |
 | [[SPMI]] | ✓ |  |  |  |
-| [[IODELAYB]] | ✓ |  |  |  |
-| [[PLLO]] | ✓ | ✓ |  |  |
-| [[OSCO]] | ✓ |  |  |  |
+| [IODELAYB](IODELAY#IODELAYB) | ✓ |  |  |  |
+| [PLLO](PLL#PLLO) | ✓ | ✓ |  |  |
+| [OSCO](OSC#OSCO) | ✓ |  |  |  |
 | [[DCCG]] | ✓ |  |  |  |
-| [[FLASH96KA]] | ✓ |  |  |  |
-| [[MIPI\_DPHY\_RX]] | ✓ |  | ✓ |  |
-| [[CLKDIVG]] | ✓ | ✓ |  |  |
+| [FLASH96KA](FLASH#FLASH96KA) | ✓ |  |  |  |
+| [MIPI_DPHY_RX](MIPI#MIPI_DPHY_RX) | ✓ |  | ✓ |  |
+| [CLKDIVG](CLKDIV#CLKDIVG) | ✓ | ✓ |  |  |
 | [[PWRGRD]] | ✓ |  |  |  |
-| [[IDDR\_MEM]] |  | ✓ | ✓ |  |
-| [[ODDR\_MEM]] |  | ✓ | ✓ |  |
-| [[IDES4\_MEM]] |  | ✓ | ✓ |  |
-| [[IDES8\_MEM]] |  | ✓ | ✓ |  |
-| [[OSER4\_MEM]] |  | ✓ | ✓ |  |
-| [[OSER8\_MEM]] |  | ✓ | ✓ |  |
+| [IDDR_MEM](IDDR#IDDR_MEM) |  | ✓ | ✓ |  |
+| [ODDR_MEM](ODDR#ODDR_MEM) |  | ✓ | ✓ |  |
+| [IDES4_MEM](IDES#IDES4_MEM) |  | ✓ | ✓ |  |
+| [IDES8_MEM](IDES#IDES8_MEM) |  | ✓ | ✓ |  |
+| [OSER4_MEM](OSER#OSER4_MEM) |  | ✓ | ✓ |  |
+| [OSER8_MEM](OSER#OSER8_MEM) |  | ✓ | ✓ |  |
 | [[DQS]] |  | ✓ | ✓ |  |
 | [[IBUF\_R]] |  | ✓ |  |  |
 | [[IOBUF\_R]] |  | ✓ |  |  |
-| [[ELVDS\_IBUF\_R]] |  | ✓ |  |  |
-| [[ELVDS\_IOBUF\_R]] |  | ✓ | ✓ |  |
-| [[OSCW]] |  | ✓ |  |  |
+| [ELVDS_IBUF_R](ELVDS#ELVDS_IBUF_R) |  | ✓ |  |  |
+| [ELVDS_IOBUF_R](ELVDS#ELVDS_IOBUF_R) |  | ✓ | ✓ |  |
+| [OSCW](OSC#OSCW) |  | ✓ |  |  |
 | [[OTP]] |  | ✓ | ✓ |  |
 | [[SAMB]] |  | ✓ | ✓ |  |
-| [[TLVDS\_IBUF\_ADC]] |  |  | ✓ |  |
-| [[MIPI\_CPHY\_IBUF]] |  |  | ✓ |  |
-| [[MIPI\_CPHY\_OBUF]] |  |  | ✓ |  |
-| [[SDP36KE]] |  |  | ✓ |  |
-| [[SDP136K]] |  |  | ✓ |  |
-| [[MULTADDALU12X12]] |  |  | ✓ |  |
-| [[MULTALU27X18]] |  |  | ✓ |  |
-| [[MULT12X12]] |  |  | ✓ |  |
-| [[MULT27X36]] |  |  | ✓ |  |
-| [[MULTACC]] |  |  | ✓ |  |
-| [[IDES14]] |  |  | ✓ |  |
-| [[IDES32]] |  |  | ✓ |  |
+| [TLVDS_IBUF_ADC](TLVDS#TLVDS_IBUF_ADC) |  |  | ✓ |  |
+| [MIPI_CPHY_IBUF](MIPI#MIPI_CPHY_IBUF) |  |  | ✓ |  |
+| [MIPI_CPHY_OBUF](MIPI#MIPI_CPHY_OBUF) |  |  | ✓ |  |
+| [SDP36KE](SDP#SDP36KE) |  |  | ✓ |  |
+| [SDP136K](SDP#SDP136K) |  |  | ✓ |  |
+| [MULTADDALU12X12](MULT#MULTADDALU12X12) |  |  | ✓ |  |
+| [MULTALU27X18](MULT#MULTALU27X18) |  |  | ✓ |  |
+| [MULT12X12](MULT#MULT12X12) |  |  | ✓ |  |
+| [MULT27X36](MULT#MULT27X36) |  |  | ✓ |  |
+| [MULTACC](MULT#MULTACC) |  |  | ✓ |  |
+| [IDES14](IDES#IDES14) |  |  | ✓ |  |
+| [IDES32](IDES#IDES32) |  |  | ✓ |  |
 | [[OSIDES32]] |  |  | ✓ |  |
 | [[OSIDES64]] |  |  | ✓ |  |
 | [[DCE]] |  |  | ✓ |  |
 | [[DDRDLL]] |  |  | ✓ |  |
-| [[DHCE]] |  |  | ✓ |  |
-| [[OSCA]] |  |  | ✓ |  |
-| [[OSCB]] |  |  | ✓ |  |
-| [[PLLA]] |  |  | ✓ |  |
+| [DHCE](DHCE#DHCE) |  |  | ✓ |  |
+| [OSCA](OSC#OSCA) |  |  | ✓ |  |
+| [OSCB](OSC#OSCB) |  |  | ✓ |  |
+| [PLLA](PLL#PLLA) |  |  | ✓ |  |
 | [[AE350\_SOC]] |  |  | ✓ |  |
 | [[AE350\_RAM]] |  |  | ✓ |  |
-| [[CMSER]] |  |  | ✓ |  |
-| [[CMSERA]] |  |  | ✓ |  |
-| [[CMSERB]] |  |  | ✓ |  |
+| [CMSER](CMSER#CMSER) |  |  | ✓ |  |
+| [CMSERA](CMSER#CMSERA) |  |  | ✓ |  |
+| [CMSERB](CMSER#CMSERB) |  |  | ✓ |  |
 | [[SAMBA]] |  |  | ✓ |  |
-| [[ADCLRC]] |  |  | ✓ |  |
-| [[ADCULC]] |  |  | ✓ |  |
-| [[ADC]] |  |  | ✓ |  |
-| [[MIPI\_DPHY]] |  |  | ✓ |  |
-| [[MIPI\_DPHYA]] |  |  | ✓ |  |
-| [[MIPI\_CPHY]] |  |  | ✓ |  |
-| [[GTR12\_QUAD]] |  |  | ✓ |  |
-| [[GTR12\_UPAR]] |  |  | ✓ |  |
-| [[GTR12\_PMAC]] |  |  | ✓ |  |
-| [[GTR12\_QUADA]] |  |  | ✓ |  |
-| [[GTR12\_UPARA]] |  |  | ✓ |  |
-| [[GTR12\_PMACA]] |  |  | ✓ |  |
-| [[GTR12\_QUADB]] |  |  | ✓ |  |
+| [ADCLRC](ADC#ADCLRC) |  |  | ✓ |  |
+| [ADCULC](ADC#ADCULC) |  |  | ✓ |  |
+| [ADC](ADC#ADC) |  |  | ✓ |  |
+| [MIPI_DPHY](MIPI#MIPI_DPHY) |  |  | ✓ |  |
+| [MIPI_DPHYA](MIPI#MIPI_DPHYA) |  |  | ✓ |  |
+| [MIPI_CPHY](MIPI#MIPI_CPHY) |  |  | ✓ |  |
+| [GTR12_QUAD](GTR12#GTR12_QUAD) |  |  | ✓ |  |
+| [GTR12_UPAR](GTR12#GTR12_UPAR) |  |  | ✓ |  |
+| [GTR12_PMAC](GTR12#GTR12_PMAC) |  |  | ✓ |  |
+| [GTR12_QUADA](GTR12#GTR12_QUADA) |  |  | ✓ |  |
+| [GTR12_UPARA](GTR12#GTR12_UPARA) |  |  | ✓ |  |
+| [GTR12_PMACA](GTR12#GTR12_PMACA) |  |  | ✓ |  |
+| [GTR12_QUADB](GTR12#GTR12_QUADB) |  |  | ✓ |  |

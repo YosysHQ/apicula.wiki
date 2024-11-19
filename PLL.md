@@ -1,3 +1,7 @@
+# PLL Related Components
+
+## PLL
+
 The PLL (Phase-Locked Loop) primitive supports independent adjustment of clock frequency, phase, and duty cycle based on a given reference input clock. It provides seven clock outputs, each of which can be configured separately to suit specific design requirements. The PLL structure diagram is as shown in Figure 5-1.
 
 
@@ -304,3 +308,629 @@ PLL #(
     .SSCPOL(SSCPOL)
 );
 ```
+
+
+## PLLA
+
+The Gowin PLLA primitive supports independent adjustment of clock frequency, phase, and duty cycle based on a given reference input clock. It provides seven clock outputs.
+
+
+This device is not yet supported in Apicula
+## Ports
+
+| Port | Size | Direction |
+|------|------|-----------|
+| CLKFB | 1 | input |
+| CLKFBOUT | 1 | output |
+| CLKIN | 1 | input |
+| CLKOUT0 | 1 | output |
+| CLKOUT1 | 1 | output |
+| CLKOUT2 | 1 | output |
+| CLKOUT3 | 1 | output |
+| CLKOUT4 | 1 | output |
+| CLKOUT5 | 1 | output |
+| CLKOUT6 | 1 | output |
+| LOCK | 1 | output |
+| MDAINC | 1 | input |
+| MDCLK | 1 | input |
+| MDOPC | 2 | input |
+| MDRDO | 8 | output |
+| MDWDI | 8 | input |
+| PLLPWD | 1 | input |
+| PSDIR | 1 | input |
+| PSPULSE | 1 | input |
+| PSSEL | 3 | input |
+| RESET | 1 | input |
+| RESET\_I | 1 | input |
+| RESET\_O | 1 | input |
+| SSCMDSEL | 7 | input |
+| SSCMDSEL\_FRAC | 3 | input |
+| SSCON | 1 | input |
+| SSCPOL | 1 | input |
+
+
+## Parameters
+
+| Parameter | Default Value |
+|-----------|---------------|
+| CLK0\_IN\_SEL | 0 (0b0) |
+| CLK0\_OUT\_SEL | 0 (0b0) |
+| CLK1\_IN\_SEL | 0 (0b0) |
+| CLK1\_OUT\_SEL | 0 (0b0) |
+| CLK2\_IN\_SEL | 0 (0b0) |
+| CLK2\_OUT\_SEL | 0 (0b0) |
+| CLK3\_IN\_SEL | 0 (0b0) |
+| CLK3\_OUT\_SEL | 0 (0b0) |
+| CLK4\_IN\_SEL | 0 (0b00) |
+| CLK4\_OUT\_SEL | 0 (0b0) |
+| CLK5\_IN\_SEL | 0 (0b0) |
+| CLK5\_OUT\_SEL | 0 (0b0) |
+| CLK6\_IN\_SEL | 0 (0b0) |
+| CLK6\_OUT\_SEL | 0 (0b0) |
+| CLKFB\_SEL | INTERNAL |
+| CLKOUT0\_DT\_DIR | 1 (0b1) |
+| CLKOUT0\_DT\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUT0\_EN | TRUE |
+| CLKOUT0\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT0\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT1\_DT\_DIR | 1 (0b1) |
+| CLKOUT1\_DT\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUT1\_EN | FALSE |
+| CLKOUT1\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT1\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT2\_DT\_DIR | 1 (0b1) |
+| CLKOUT2\_DT\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUT2\_EN | FALSE |
+| CLKOUT2\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT2\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT3\_DT\_DIR | 1 (0b1) |
+| CLKOUT3\_DT\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUT3\_EN | FALSE |
+| CLKOUT3\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT3\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT4\_EN | FALSE |
+| CLKOUT4\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT4\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT5\_EN | FALSE |
+| CLKOUT5\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT5\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT6\_EN | FALSE |
+| CLKOUT6\_PE\_COARSE | 0 (0b00000000000000000000000000000000) |
+| CLKOUT6\_PE\_FINE | 0 (0b00000000000000000000000000000000) |
+| DE0\_EN | FALSE |
+| DE1\_EN | FALSE |
+| DE2\_EN | FALSE |
+| DE3\_EN | FALSE |
+| DE4\_EN | FALSE |
+| DE5\_EN | FALSE |
+| DE6\_EN | FALSE |
+| DYN\_DPA\_EN | FALSE |
+| DYN\_PE0\_SEL | FALSE |
+| DYN\_PE1\_SEL | FALSE |
+| DYN\_PE2\_SEL | FALSE |
+| DYN\_PE3\_SEL | FALSE |
+| DYN\_PE4\_SEL | FALSE |
+| DYN\_PE5\_SEL | FALSE |
+| DYN\_PE6\_SEL | FALSE |
+| FBDIV\_SEL | 1 (0b00000000000000000000000000000001) |
+| FCLKIN | 100.0 |
+| ICP\_SEL | xxxxxx |
+| IDIV\_SEL | 1 (0b00000000000000000000000000000001) |
+| LPF\_CAP | 0 (0b00) |
+| LPF\_RES | xxx |
+| MDIV\_FRAC\_SEL | 0 (0b00000000000000000000000000000000) |
+| MDIV\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV0\_FRAC\_SEL | 0 (0b00000000000000000000000000000000) |
+| ODIV0\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV1\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV2\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV3\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV4\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV5\_SEL | 8 (0b00000000000000000000000000001000) |
+| ODIV6\_SEL | 8 (0b00000000000000000000000000001000) |
+| RESET\_I\_EN | FALSE |
+| RESET\_O\_EN | FALSE |
+| SSC\_EN | FALSE |
+
+
+## Verilog Instantiation
+```verilog
+PLLA #(
+    .CLK0_IN_SEL(CLK0_IN_SEL),
+    .CLK0_OUT_SEL(CLK0_OUT_SEL),
+    .CLK1_IN_SEL(CLK1_IN_SEL),
+    .CLK1_OUT_SEL(CLK1_OUT_SEL),
+    .CLK2_IN_SEL(CLK2_IN_SEL),
+    .CLK2_OUT_SEL(CLK2_OUT_SEL),
+    .CLK3_IN_SEL(CLK3_IN_SEL),
+    .CLK3_OUT_SEL(CLK3_OUT_SEL),
+    .CLK4_IN_SEL(CLK4_IN_SEL),
+    .CLK4_OUT_SEL(CLK4_OUT_SEL),
+    .CLK5_IN_SEL(CLK5_IN_SEL),
+    .CLK5_OUT_SEL(CLK5_OUT_SEL),
+    .CLK6_IN_SEL(CLK6_IN_SEL),
+    .CLK6_OUT_SEL(CLK6_OUT_SEL),
+    .CLKFB_SEL(CLKFB_SEL),
+    .CLKOUT0_DT_DIR(CLKOUT0_DT_DIR),
+    .CLKOUT0_DT_STEP(CLKOUT0_DT_STEP),
+    .CLKOUT0_EN(CLKOUT0_EN),
+    .CLKOUT0_PE_COARSE(CLKOUT0_PE_COARSE),
+    .CLKOUT0_PE_FINE(CLKOUT0_PE_FINE),
+    .CLKOUT1_DT_DIR(CLKOUT1_DT_DIR),
+    .CLKOUT1_DT_STEP(CLKOUT1_DT_STEP),
+    .CLKOUT1_EN(CLKOUT1_EN),
+    .CLKOUT1_PE_COARSE(CLKOUT1_PE_COARSE),
+    .CLKOUT1_PE_FINE(CLKOUT1_PE_FINE),
+    .CLKOUT2_DT_DIR(CLKOUT2_DT_DIR),
+    .CLKOUT2_DT_STEP(CLKOUT2_DT_STEP),
+    .CLKOUT2_EN(CLKOUT2_EN),
+    .CLKOUT2_PE_COARSE(CLKOUT2_PE_COARSE),
+    .CLKOUT2_PE_FINE(CLKOUT2_PE_FINE),
+    .CLKOUT3_DT_DIR(CLKOUT3_DT_DIR),
+    .CLKOUT3_DT_STEP(CLKOUT3_DT_STEP),
+    .CLKOUT3_EN(CLKOUT3_EN),
+    .CLKOUT3_PE_COARSE(CLKOUT3_PE_COARSE),
+    .CLKOUT3_PE_FINE(CLKOUT3_PE_FINE),
+    .CLKOUT4_EN(CLKOUT4_EN),
+    .CLKOUT4_PE_COARSE(CLKOUT4_PE_COARSE),
+    .CLKOUT4_PE_FINE(CLKOUT4_PE_FINE),
+    .CLKOUT5_EN(CLKOUT5_EN),
+    .CLKOUT5_PE_COARSE(CLKOUT5_PE_COARSE),
+    .CLKOUT5_PE_FINE(CLKOUT5_PE_FINE),
+    .CLKOUT6_EN(CLKOUT6_EN),
+    .CLKOUT6_PE_COARSE(CLKOUT6_PE_COARSE),
+    .CLKOUT6_PE_FINE(CLKOUT6_PE_FINE),
+    .DE0_EN(DE0_EN),
+    .DE1_EN(DE1_EN),
+    .DE2_EN(DE2_EN),
+    .DE3_EN(DE3_EN),
+    .DE4_EN(DE4_EN),
+    .DE5_EN(DE5_EN),
+    .DE6_EN(DE6_EN),
+    .DYN_DPA_EN(DYN_DPA_EN),
+    .DYN_PE0_SEL(DYN_PE0_SEL),
+    .DYN_PE1_SEL(DYN_PE1_SEL),
+    .DYN_PE2_SEL(DYN_PE2_SEL),
+    .DYN_PE3_SEL(DYN_PE3_SEL),
+    .DYN_PE4_SEL(DYN_PE4_SEL),
+    .DYN_PE5_SEL(DYN_PE5_SEL),
+    .DYN_PE6_SEL(DYN_PE6_SEL),
+    .FBDIV_SEL(FBDIV_SEL),
+    .FCLKIN(FCLKIN),
+    .ICP_SEL(ICP_SEL),
+    .IDIV_SEL(IDIV_SEL),
+    .LPF_CAP(LPF_CAP),
+    .LPF_RES(LPF_RES),
+    .MDIV_FRAC_SEL(MDIV_FRAC_SEL),
+    .MDIV_SEL(MDIV_SEL),
+    .ODIV0_FRAC_SEL(ODIV0_FRAC_SEL),
+    .ODIV0_SEL(ODIV0_SEL),
+    .ODIV1_SEL(ODIV1_SEL),
+    .ODIV2_SEL(ODIV2_SEL),
+    .ODIV3_SEL(ODIV3_SEL),
+    .ODIV4_SEL(ODIV4_SEL),
+    .ODIV5_SEL(ODIV5_SEL),
+    .ODIV6_SEL(ODIV6_SEL),
+    .RESET_I_EN(RESET_I_EN),
+    .RESET_O_EN(RESET_O_EN),
+    .SSC_EN(SSC_EN)
+) plla_inst (
+    .CLKFB(CLKFB),
+    .CLKFBOUT(CLKFBOUT),
+    .CLKIN(CLKIN),
+    .CLKOUT0(CLKOUT0),
+    .CLKOUT1(CLKOUT1),
+    .CLKOUT2(CLKOUT2),
+    .CLKOUT3(CLKOUT3),
+    .CLKOUT4(CLKOUT4),
+    .CLKOUT5(CLKOUT5),
+    .CLKOUT6(CLKOUT6),
+    .LOCK(LOCK),
+    .MDAINC(MDAINC),
+    .MDCLK(MDCLK),
+    .MDOPC(MDOPC),
+    .MDRDO(MDRDO),
+    .MDWDI(MDWDI),
+    .PLLPWD(PLLPWD),
+    .PSDIR(PSDIR),
+    .PSPULSE(PSPULSE),
+    .PSSEL(PSSEL),
+    .RESET(RESET),
+    .RESET_I(RESET_I),
+    .RESET_O(RESET_O),
+    .SSCMDSEL(SSCMDSEL),
+    .SSCMDSEL_FRAC(SSCMDSEL_FRAC),
+    .SSCON(SSCON),
+    .SSCPOL(SSCPOL)
+);
+```
+
+
+## PLLO
+
+The Gowin PLL (Phase-Locked Loop) primitive, denoted as "PLLO", supports four clock outputs and adjusts frequency, phase, and duty cycle based on a given input clock. It can adjust the frequency of the input clock CLKIN through multiplication and division.
+
+
+This device is not yet supported in Apicula
+## Ports
+
+| Port | Size | Direction |
+|------|------|-----------|
+| CLKFB | 1 | input |
+| CLKIN | 1 | input |
+| CLKOUTA | 1 | output |
+| CLKOUTB | 1 | output |
+| CLKOUTC | 1 | output |
+| CLKOUTD | 1 | output |
+| DTA | 4 | input |
+| DTB | 4 | input |
+| ENCLKA | 1 | input |
+| ENCLKB | 1 | input |
+| ENCLKC | 1 | input |
+| ENCLKD | 1 | input |
+| FBDSEL | 6 | input |
+| ICPSEL | 5 | input |
+| IDSEL | 6 | input |
+| LOCK | 1 | output |
+| LPFRES | 3 | input |
+| ODSELA | 7 | input |
+| ODSELB | 7 | input |
+| ODSELC | 7 | input |
+| ODSELD | 7 | input |
+| PSDIR | 1 | input |
+| PSPULSE | 1 | input |
+| PSSEL | 2 | input |
+| RESET | 1 | input |
+| RESET\_I | 1 | input |
+| RESET\_P | 1 | input |
+| RESET\_S | 1 | input |
+
+
+## Parameters
+
+| Parameter | Default Value |
+|-----------|---------------|
+| CLKA\_IN\_SEL | 0 (0b00) |
+| CLKA\_OUT\_SEL | 0 (0b0) |
+| CLKB\_IN\_SEL | 0 (0b00) |
+| CLKB\_OUT\_SEL | 0 (0b0) |
+| CLKC\_IN\_SEL | 0 (0b00) |
+| CLKC\_OUT\_SEL | 0 (0b0) |
+| CLKD\_IN\_SEL | 0 (0b00) |
+| CLKD\_OUT\_SEL | 0 (0b0) |
+| CLKFB\_SEL | INTERNAL |
+| CLKOUTA\_DT\_DIR | 1 (0b1) |
+| CLKOUTA\_DT\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUTA\_EN | TRUE |
+| CLKOUTB\_DT\_DIR | 1 (0b1) |
+| CLKOUTB\_DT\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUTB\_EN | TRUE |
+| CLKOUTC\_EN | TRUE |
+| CLKOUTD\_EN | TRUE |
+| DTMS\_ENB | FALSE |
+| DTMS\_ENC | FALSE |
+| DTMS\_END | FALSE |
+| DYN\_DPA\_EN | FALSE |
+| DYN\_DTA\_SEL | FALSE |
+| DYN\_DTB\_SEL | FALSE |
+| DYN\_FBDIV\_SEL | FALSE |
+| DYN\_ICP\_SEL | FALSE |
+| DYN\_IDIV\_SEL | FALSE |
+| DYN\_ODIVA\_SEL | FALSE |
+| DYN\_ODIVB\_SEL | FALSE |
+| DYN\_ODIVC\_SEL | FALSE |
+| DYN\_ODIVD\_SEL | FALSE |
+| DYN\_PSB\_SEL | FALSE |
+| DYN\_PSC\_SEL | FALSE |
+| DYN\_PSD\_SEL | FALSE |
+| DYN\_RES\_SEL | FALSE |
+| FBDIV\_SEL | 0 (0b00000000000000000000000000000000) |
+| FCLKIN | 100.0 |
+| ICP\_SEL | xxxxx |
+| IDIV\_SEL | 0 (0b00000000000000000000000000000000) |
+| LPR\_REF | xxxxxxx |
+| ODIVA\_SEL | 6 (0b00000000000000000000000000000110) |
+| ODIVB\_SEL | 6 (0b00000000000000000000000000000110) |
+| ODIVC\_SEL | 6 (0b00000000000000000000000000000110) |
+| ODIVD\_SEL | 6 (0b00000000000000000000000000000110) |
+| PSB\_COARSE | 1 (0b00000000000000000000000000000001) |
+| PSB\_FINE | 0 (0b00000000000000000000000000000000) |
+| PSC\_COARSE | 1 (0b00000000000000000000000000000001) |
+| PSC\_FINE | 0 (0b00000000000000000000000000000000) |
+| PSD\_COARSE | 1 (0b00000000000000000000000000000001) |
+| PSD\_FINE | 0 (0b00000000000000000000000000000000) |
+| RESET\_I\_EN | FALSE |
+| RESET\_S\_EN | FALSE |
+
+
+## Verilog Instantiation
+```verilog
+PLLO #(
+    .CLKA_IN_SEL(CLKA_IN_SEL),
+    .CLKA_OUT_SEL(CLKA_OUT_SEL),
+    .CLKB_IN_SEL(CLKB_IN_SEL),
+    .CLKB_OUT_SEL(CLKB_OUT_SEL),
+    .CLKC_IN_SEL(CLKC_IN_SEL),
+    .CLKC_OUT_SEL(CLKC_OUT_SEL),
+    .CLKD_IN_SEL(CLKD_IN_SEL),
+    .CLKD_OUT_SEL(CLKD_OUT_SEL),
+    .CLKFB_SEL(CLKFB_SEL),
+    .CLKOUTA_DT_DIR(CLKOUTA_DT_DIR),
+    .CLKOUTA_DT_STEP(CLKOUTA_DT_STEP),
+    .CLKOUTA_EN(CLKOUTA_EN),
+    .CLKOUTB_DT_DIR(CLKOUTB_DT_DIR),
+    .CLKOUTB_DT_STEP(CLKOUTB_DT_STEP),
+    .CLKOUTB_EN(CLKOUTB_EN),
+    .CLKOUTC_EN(CLKOUTC_EN),
+    .CLKOUTD_EN(CLKOUTD_EN),
+    .DTMS_ENB(DTMS_ENB),
+    .DTMS_ENC(DTMS_ENC),
+    .DTMS_END(DTMS_END),
+    .DYN_DPA_EN(DYN_DPA_EN),
+    .DYN_DTA_SEL(DYN_DTA_SEL),
+    .DYN_DTB_SEL(DYN_DTB_SEL),
+    .DYN_FBDIV_SEL(DYN_FBDIV_SEL),
+    .DYN_ICP_SEL(DYN_ICP_SEL),
+    .DYN_IDIV_SEL(DYN_IDIV_SEL),
+    .DYN_ODIVA_SEL(DYN_ODIVA_SEL),
+    .DYN_ODIVB_SEL(DYN_ODIVB_SEL),
+    .DYN_ODIVC_SEL(DYN_ODIVC_SEL),
+    .DYN_ODIVD_SEL(DYN_ODIVD_SEL),
+    .DYN_PSB_SEL(DYN_PSB_SEL),
+    .DYN_PSC_SEL(DYN_PSC_SEL),
+    .DYN_PSD_SEL(DYN_PSD_SEL),
+    .DYN_RES_SEL(DYN_RES_SEL),
+    .FBDIV_SEL(FBDIV_SEL),
+    .FCLKIN(FCLKIN),
+    .ICP_SEL(ICP_SEL),
+    .IDIV_SEL(IDIV_SEL),
+    .LPR_REF(LPR_REF),
+    .ODIVA_SEL(ODIVA_SEL),
+    .ODIVB_SEL(ODIVB_SEL),
+    .ODIVC_SEL(ODIVC_SEL),
+    .ODIVD_SEL(ODIVD_SEL),
+    .PSB_COARSE(PSB_COARSE),
+    .PSB_FINE(PSB_FINE),
+    .PSC_COARSE(PSC_COARSE),
+    .PSC_FINE(PSC_FINE),
+    .PSD_COARSE(PSD_COARSE),
+    .PSD_FINE(PSD_FINE),
+    .RESET_I_EN(RESET_I_EN),
+    .RESET_S_EN(RESET_S_EN)
+) pllo_inst (
+    .CLKFB(CLKFB),
+    .CLKIN(CLKIN),
+    .CLKOUTA(CLKOUTA),
+    .CLKOUTB(CLKOUTB),
+    .CLKOUTC(CLKOUTC),
+    .CLKOUTD(CLKOUTD),
+    .DTA(DTA),
+    .DTB(DTB),
+    .ENCLKA(ENCLKA),
+    .ENCLKB(ENCLKB),
+    .ENCLKC(ENCLKC),
+    .ENCLKD(ENCLKD),
+    .FBDSEL(FBDSEL),
+    .ICPSEL(ICPSEL),
+    .IDSEL(IDSEL),
+    .LOCK(LOCK),
+    .LPFRES(LPFRES),
+    .ODSELA(ODSELA),
+    .ODSELB(ODSELB),
+    .ODSELC(ODSELC),
+    .ODSELD(ODSELD),
+    .PSDIR(PSDIR),
+    .PSPULSE(PSPULSE),
+    .PSSEL(PSSEL),
+    .RESET(RESET),
+    .RESET_I(RESET_I),
+    .RESET_P(RESET_P),
+    .RESET_S(RESET_S)
+);
+```
+
+
+## PLLVR
+
+The Gowin PLLVR primitive is a Phase-Locked Loop with regulator that uses an external input reference clock signal to control the frequency and phase in the loop of internal oscillation signals. It can adjust the frequency, phase, duty cycle, and frequency (multiplication and division) of the input clock based on given parameters IDIV, FBDIV, ODIV, and SDIV, which can be adjusted to get the clock signal with expected frequency. The formulas for adjusting the output frequencies are fCLKOUT = (fCLKIN * FBDIV) / IDIV, fVCO = fCLKOUT * ODIV, fCLKOUTD = fCLKOUT * SDIV, and fPFD = fCLKIN / IDIV = fCLKOUT / FBDIV.
+
+
+This device is supported in Apicula.
+## Ports
+
+| Port | Size | Direction |
+|------|------|-----------|
+| CLKFB | 1 | input |
+| CLKIN | 1 | input |
+| CLKOUT | 1 | output |
+| CLKOUTD | 1 | output |
+| CLKOUTD3 | 1 | output |
+| CLKOUTP | 1 | output |
+| DUTYDA | 4 | input |
+| FBDSEL | 6 | input |
+| FDLY | 4 | input |
+| IDSEL | 6 | input |
+| LOCK | 1 | output |
+| ODSEL | 6 | input |
+| PSDA | 4 | input |
+| RESET | 1 | input |
+| RESET\_P | 1 | input |
+| VREN | 1 | input |
+
+
+## Parameters
+
+| Parameter | Default Value |
+|-----------|---------------|
+| CLKFB\_SEL | internal |
+| CLKOUTD3\_SRC | CLKOUT |
+| CLKOUTD\_BYPASS | false |
+| CLKOUTD\_SRC | CLKOUT |
+| CLKOUTP\_BYPASS | false |
+| CLKOUTP\_DLY\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUTP\_FT\_DIR | 1 (0b1) |
+| CLKOUT\_BYPASS | false |
+| CLKOUT\_DLY\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUT\_FT\_DIR | 1 (0b1) |
+| DEVICE | GW1NS-4 |
+| DUTYDA\_SEL | 1000  |
+| DYN\_DA\_EN | false |
+| DYN\_FBDIV\_SEL | false |
+| DYN\_IDIV\_SEL | false |
+| DYN\_ODIV\_SEL | false |
+| DYN\_SDIV\_SEL | 2 (0b00000000000000000000000000000010) |
+| FBDIV\_SEL | 0 (0b00000000000000000000000000000000) |
+| FCLKIN | 100.0 |
+| IDIV\_SEL | 0 (0b00000000000000000000000000000000) |
+| ODIV\_SEL | 8 (0b00000000000000000000000000001000) |
+| PSDA\_SEL | 0000  |
+
+
+## Verilog Instantiation
+```verilog
+PLLVR #(
+    .CLKFB_SEL(CLKFB_SEL),
+    .CLKOUTD3_SRC(CLKOUTD3_SRC),
+    .CLKOUTD_BYPASS(CLKOUTD_BYPASS),
+    .CLKOUTD_SRC(CLKOUTD_SRC),
+    .CLKOUTP_BYPASS(CLKOUTP_BYPASS),
+    .CLKOUTP_DLY_STEP(CLKOUTP_DLY_STEP),
+    .CLKOUTP_FT_DIR(CLKOUTP_FT_DIR),
+    .CLKOUT_BYPASS(CLKOUT_BYPASS),
+    .CLKOUT_DLY_STEP(CLKOUT_DLY_STEP),
+    .CLKOUT_FT_DIR(CLKOUT_FT_DIR),
+    .DEVICE(DEVICE),
+    .DUTYDA_SEL(DUTYDA_SEL),
+    .DYN_DA_EN(DYN_DA_EN),
+    .DYN_FBDIV_SEL(DYN_FBDIV_SEL),
+    .DYN_IDIV_SEL(DYN_IDIV_SEL),
+    .DYN_ODIV_SEL(DYN_ODIV_SEL),
+    .DYN_SDIV_SEL(DYN_SDIV_SEL),
+    .FBDIV_SEL(FBDIV_SEL),
+    .FCLKIN(FCLKIN),
+    .IDIV_SEL(IDIV_SEL),
+    .ODIV_SEL(ODIV_SEL),
+    .PSDA_SEL(PSDA_SEL)
+) pllvr_inst (
+    .CLKFB(CLKFB),
+    .CLKIN(CLKIN),
+    .CLKOUT(CLKOUT),
+    .CLKOUTD(CLKOUTD),
+    .CLKOUTD3(CLKOUTD3),
+    .CLKOUTP(CLKOUTP),
+    .DUTYDA(DUTYDA),
+    .FBDSEL(FBDSEL),
+    .FDLY(FDLY),
+    .IDSEL(IDSEL),
+    .LOCK(LOCK),
+    .ODSEL(ODSEL),
+    .PSDA(PSDA),
+    .RESET(RESET),
+    .RESET_P(RESET_P),
+    .VREN(VREN)
+);
+```
+
+
+## rPLL
+
+Here is a summary of the functionality of the Gowin rPLL primitive based on the provided text:
+
+The Gowin rPLL (rational Phase-Locked Loop) primitive adjusts clock phase, duty cycle, frequency (multiplication and division), to generate output clocks with different phases and frequencies. It can multiply or divide the input clock frequency by a factor determined by FBDIV and IDIV, respectively, resulting in an output clock frequency of fCLKOUT = (fCLKIN * FBDIV) / IDIV. Additionally, it can adjust the output clock duty cycle based on the ODIV value, with the output clock frequency being fVCO = fCLKOUT * ODIV.
+
+
+This device is supported in Apicula.
+## Ports
+
+| Port | Size | Direction |
+|------|------|-----------|
+| CLKFB | 1 | input |
+| CLKIN | 1 | input |
+| CLKOUT | 1 | output |
+| CLKOUTD | 1 | output |
+| CLKOUTD3 | 1 | output |
+| CLKOUTP | 1 | output |
+| DUTYDA | 4 | input |
+| FBDSEL | 6 | input |
+| FDLY | 4 | input |
+| IDSEL | 6 | input |
+| LOCK | 1 | output |
+| ODSEL | 6 | input |
+| PSDA | 4 | input |
+| RESET | 1 | input |
+| RESET\_P | 1 | input |
+
+
+## Parameters
+
+| Parameter | Default Value |
+|-----------|---------------|
+| CLKFB\_SEL | internal |
+| CLKOUTD3\_SRC | CLKOUT |
+| CLKOUTD\_BYPASS | false |
+| CLKOUTD\_SRC | CLKOUT |
+| CLKOUTP\_BYPASS | false |
+| CLKOUTP\_DLY\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUTP\_FT\_DIR | 1 (0b1) |
+| CLKOUT\_BYPASS | false |
+| CLKOUT\_DLY\_STEP | 0 (0b00000000000000000000000000000000) |
+| CLKOUT\_FT\_DIR | 1 (0b1) |
+| DEVICE | GW1N-1 |
+| DUTYDA\_SEL | 1000  |
+| DYN\_DA\_EN | false |
+| DYN\_FBDIV\_SEL | false |
+| DYN\_IDIV\_SEL | false |
+| DYN\_ODIV\_SEL | false |
+| DYN\_SDIV\_SEL | 2 (0b00000000000000000000000000000010) |
+| FBDIV\_SEL | 0 (0b00000000000000000000000000000000) |
+| FCLKIN | 100.0 |
+| IDIV\_SEL | 0 (0b00000000000000000000000000000000) |
+| ODIV\_SEL | 8 (0b00000000000000000000000000001000) |
+| PSDA\_SEL | 0000  |
+
+
+## Verilog Instantiation
+```verilog
+rPLL #(
+    .CLKFB_SEL(CLKFB_SEL),
+    .CLKOUTD3_SRC(CLKOUTD3_SRC),
+    .CLKOUTD_BYPASS(CLKOUTD_BYPASS),
+    .CLKOUTD_SRC(CLKOUTD_SRC),
+    .CLKOUTP_BYPASS(CLKOUTP_BYPASS),
+    .CLKOUTP_DLY_STEP(CLKOUTP_DLY_STEP),
+    .CLKOUTP_FT_DIR(CLKOUTP_FT_DIR),
+    .CLKOUT_BYPASS(CLKOUT_BYPASS),
+    .CLKOUT_DLY_STEP(CLKOUT_DLY_STEP),
+    .CLKOUT_FT_DIR(CLKOUT_FT_DIR),
+    .DEVICE(DEVICE),
+    .DUTYDA_SEL(DUTYDA_SEL),
+    .DYN_DA_EN(DYN_DA_EN),
+    .DYN_FBDIV_SEL(DYN_FBDIV_SEL),
+    .DYN_IDIV_SEL(DYN_IDIV_SEL),
+    .DYN_ODIV_SEL(DYN_ODIV_SEL),
+    .DYN_SDIV_SEL(DYN_SDIV_SEL),
+    .FBDIV_SEL(FBDIV_SEL),
+    .FCLKIN(FCLKIN),
+    .IDIV_SEL(IDIV_SEL),
+    .ODIV_SEL(ODIV_SEL),
+    .PSDA_SEL(PSDA_SEL)
+) rpll_inst (
+    .CLKFB(CLKFB),
+    .CLKIN(CLKIN),
+    .CLKOUT(CLKOUT),
+    .CLKOUTD(CLKOUTD),
+    .CLKOUTD3(CLKOUTD3),
+    .CLKOUTP(CLKOUTP),
+    .DUTYDA(DUTYDA),
+    .FBDSEL(FBDSEL),
+    .FDLY(FDLY),
+    .IDSEL(IDSEL),
+    .LOCK(LOCK),
+    .ODSEL(ODSEL),
+    .PSDA(PSDA),
+    .RESET(RESET),
+    .RESET_P(RESET_P)
+);
+```
+
+
