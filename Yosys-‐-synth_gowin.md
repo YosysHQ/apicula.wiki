@@ -89,7 +89,7 @@ The various -no* options can be used to disable advanced features when troublesh
 The `synth_gowin` command generates a JSON netlist that serves as input for the next step in the toolchain. 
 
 For details on the subsequent steps:
-- Place and Route: See [nextpnr-himbaechel documentation](nextpnr-himbaechel)
+- Place and Route: See [nextpnr-himbaechel documentation](Nextpnr‐Himbaechel-Gowin)
 - Bitstream Generation: See [gowin_pack documentation](gowin_pack)
 
 ## Tips and Best Practices
